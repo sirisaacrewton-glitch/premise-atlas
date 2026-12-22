@@ -177,7 +177,7 @@ $$
 確認日はすべて 2026-12-22。ネットワークの制限で外部のページの本文は開けず、検索結果で確かめた。
 
 **A：本文を確認**
-- [A1] Summa Mathematica の該当ページ（各節のリンク）。このノートと同じ作者のサイトで、独立した典拠ではない。証明はそのページで検証できる。
+- [A1] Summa Mathematica の該当ページ（各節のリンク）。このノートと同じ作者のサイトで、独立した典拠ではない。今回全文を読んだのはメイの定理と陪審定理のページだけで、ほかの 3 ページは定理の主張を一部確かめただけである。
 
 **B：検索結果に出た原文の引用か要旨で確認**
 - [B1] 第 3 ラテラノ公会議（1179 年）の教皇選挙に関する決定。[英訳 1](https://sourcebooks.web.fordham.edu/source/lat3-elect.asp)、[英訳 2](https://arcaneknowledge.org/catholic/councils/council11.htm)、1159 年の二重選挙については[解説](https://www.csun.edu/~hcfll004/Elections_Alex_III_1179.html)
