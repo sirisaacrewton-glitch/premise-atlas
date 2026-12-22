@@ -1,5 +1,6 @@
 {
   "name": "前提の地図",
+  "url": "https://sirisaacrewton-glitch.github.io/premise-atlas/",
   "math": "../summa-mathematica",
   "mathUrl": "https://sirisaacrewton-glitch.github.io/summa-mathematica/",
   "featured": "beliefs/01-majority-rule",
@@ -13,7 +14,7 @@
     { "kind": "mechanisms", "title": "同調と、情報の連鎖" }
   ],
   "confidence": {
-    "A": "本文を読んで確かめた",
+    "A": "本文の該当箇所を読んで確かめた",
     "B": "原文の引用か、論文の要旨で確かめた",
     "C": "二次資料の要約だけを見た",
     "D": "まだ確かめていない"

@@ -44,10 +44,10 @@ function renderPage(p) {
     else if (line.trim() && !/^\*\*[A-D]：/.test(line)) conf += line + '\n';
   }
   const usedSrc = new Set();
-  const refs = s => s.replace(/\[([A-D]\d+)\](?!\()/g, (_, k) => {
+  const refs = s => s.replace(/\[([A-D]\d+)\](?!\()([。、）]?)/g, (_, k, end) => {
     if (!sources[k]) throw new Error(`${p.id}: 典拠 ${k} がない`);
     usedSrc.add(k);
-    return `<a class="src c${k[0]}" href="#src-${k}" data-card="src-${k}" aria-label="典拠 ${k}">${k}</a>`;
+    return `<span class="nb"><a class="src c${k[0]}" href="#src-${k}" data-card="src-${k}" aria-label="典拠 ${k}">${k}</a>${end}</span>`;
   });
   const extra = (s, keep) => s
     .replace(MATH_BLOCK, (_, l) => '\n' + keep(mathBlock(l)) + '\n')
@@ -86,7 +86,7 @@ function renderPage(p) {
   const n = Object.values(sources).reduce((a, s) => (a[s.c] = (a[s.c] || 0) + 1, a), {});
   const count = Object.keys(site.confidence).map(c => `<li><b class="src c${c}">${c}</b>${esc(site.confidence[c])}<strong>${n[c] || 0}件</strong></li>`).join('');
   return shell({
-    up, title: p.meta.title, desc: p.meta.hook, body: `
+    up, id: p.id, title: p.meta.title, desc: p.meta.hook, body: `
 <header class="hero"><div class="wrap split"><div><p class="kind">${site.kinds[p.kind].name}</p><h1>${heading(p.meta)}</h1><p class="hook">${esc(p.meta.hook)}</p>${p.meta.notice ? `<p class="notice">${esc(p.meta.notice)}</p>` : ''}</div>${tower(p)}</div></header>
 <nav class="toc" aria-label="目次"><div class="scroll">${nav}<a href="#sources">典拠</a></div></nav>
 <main class="prose">${html}
@@ -112,12 +112,15 @@ function tower(p) {
 <div class="ctl"><p class="ask">こうなると、どの柱が倒れる？</p>${opts}<p class="say" role="status">3 本とも立っている。条件を選んでみよう。</p></div></section>`;
 }
 
-function shell({ up, title, desc, body, data = {} }) {
+function shell({ up, title, desc, body, id = 'index', data = {} }) {
+  const img = `assets/share/${path.basename(id)}.png`, hasImg = fs.existsSync(path.join(root, img));
+  const imgHash = hasImg && crypto.createHash('md5').update(fs.readFileSync(path.join(root, img))).digest('hex').slice(0, 8);
   const full = title === site.name ? title : `${title} | ${site.name}`;
   return `<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">
-<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta name="theme-color" content="#ffcf24">
+<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${id === 'index' ? 'website' : 'article'}"><meta property="og:site_name" content="${esc(site.name)}"><meta property="og:url" content="${site.url}${id === 'index' ? '' : id + '.html'}">${hasImg ? `<meta property="og:image" content="${site.url}${img}?v=${imgHash}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">` : ''}
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17161a" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="${up}assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
