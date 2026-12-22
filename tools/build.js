@@ -107,7 +107,7 @@ function tower(p) {
     return `<g class="pillar p${i}" data-i="${i}"><rect x="${X[i] - 32}" y="112" width="64" height="180"/><path d="M${X[i] + 14} 112h18v180h-18z" class="shade"/><path d="M${X[i] - 40} 276h80v16h-80zM${X[i] - 40} 112h80v14h-80z"/><text text-anchor="middle">${ch.map((c, j) => `<tspan x="${X[i]}" y="${y0 + j * 34 + 12}">${esc(c)}</tspan>`).join('')}</text></g>`;
   }).join('');
   const opts = g.map((x, i) => `<fieldset class="p${i}"><legend>${esc(x.claim)}</legend>${x.breaks.map((b, j) => `<label><input type="checkbox" data-i="${i}" id="brk-${i}-${j}"><span>${esc(b)}</span></label>`).join('')}</fieldset>`).join('');
-  return `<section class="tower" aria-label="前提の塔" data-names="${esc(JSON.stringify(g.map(x => x.name)))}">
+  return `<section class="tower" aria-label="前提の塔" data-names="${esc(JSON.stringify(g.map(x => x.name)))}"${p.meta.say ? ` data-say="${esc(JSON.stringify(p.meta.say))}"` : ''}>
 <svg viewBox="0 0 420 330" role="img" aria-label="「${esc(p.meta.title)}」という板を、${g.map(x => x.name).join('・')}の 3 本の柱が支える図">${pillars}<path class="ground" d="M-900 292h2220v38H-900z"/><g class="slab"><rect x="24" y="52" width="372" height="60"/><path class="shade" d="M24 98h372v14H24z"/><text x="210" y="86" text-anchor="middle">${esc(p.meta.short)}</text></g></svg>
 <div class="ctl"><p class="ask">こうなると、どの柱が倒れる？</p>${opts}<p class="say" role="status">3 本とも立っている。条件を選んでみよう。</p></div></section>`;
 }
@@ -128,7 +128,7 @@ function shell({ up, title, desc, body, id = 'index', data = {} }) {
 </head><body data-up="${up}">
 <div class="bar"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/icon.svg" alt="" width="28" height="28">${esc(site.name)}</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
 ${body}
-<footer><div class="wrap"><p>${esc(site.name)}は、信じられていることや社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="${site.mathUrl}">Summa Mathematica</a>にあります。</p></div></footer>
+<footer><div class="wrap"><p>${esc(site.name)}は、ふだん意識せずに使っている判断の近道や、社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="${site.mathUrl}">Summa Mathematica</a>にあります。</p></div></footer>
 <div id="card" class="card" popover="auto"></div>
 <dialog id="search" aria-labelledby="search-t" closedby="any"><h1 id="search-t" class="sr">サイト内をさがす</h1>
 <form method="dialog"><input type="search" id="q" autocomplete="off" enterkeyhint="search" placeholder="例：たすうけつ、同調、3分の2" aria-label="さがす言葉" aria-controls="hits"><button aria-label="閉じる">閉じる</button></form>
@@ -148,8 +148,8 @@ const shelf = Object.entries(site.kinds).map(([k, v]) => {
   return `<section class="${k}"><h2>${v.name}</h2><p>${esc(v.ask)}</p><ul>${mine}</ul></section>`;
 }).join('');
 fs.writeFileSync(path.join(root, 'index.html'), shell({
-  up: '', title: site.name, desc: '当たり前に信じられていることや社会の仕組みが、何を前提にしていて、何が起こると崩れるのかを調べるノート。', body: `
-<header class="hero"><div class="wrap split"><div><h1><span>その「正しい」、</span><span>柱を抜いても</span><span>立っていられる？</span></h1><p class="hook">みんなが信じていることも、いくつかの前提に支えられている。どの前提が、何が起こると崩れるのか。塔の柱を倒して試してみよう。</p><a class="btn" href="${feat.id}.html">「${esc(feat.meta.title)}」を読む</a></div>${tower(feat)}</div></header>
+  up: '', title: site.name, desc: 'ふだん意識せずに使っている判断の近道や、当たり前に動く社会の仕組みが、何を前提にしていて、何が起こると崩れるのかを調べるノート。', body: `
+<header class="hero"><div class="wrap split"><div><h1><span>その「正しい」、</span><span>柱を抜いても</span><span>立っていられる？</span></h1><p class="hook">「みんなが賛成したから」「選挙で決まったから」。私たちは毎日、考える手間を省く近道を使っている。近道はたいてい役に立つが、前提が崩れると行き先を間違える。塔の柱を倒して試してみよう。</p><a class="btn" href="${feat.id}.html">「${esc(feat.meta.title)}」を読む</a></div>${tower(feat)}</div></header>
 <main><div class="wrap shelf">${shelf}</div>
 <section class="how"><div class="wrap"><h2>どこまで確かめたかを、隠さない</h2><p>本文の印は典拠の確認度です。押すと、出どころと確かめ方が見られます。</p><ul class="conf">${Object.entries(site.confidence).map(([c, t]) => `<li><b class="src c${c}">${c}</b>${esc(t)}</li>`).join('')}</ul></div></section></main>` }));
 console.log('index.html');

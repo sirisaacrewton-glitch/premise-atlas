@@ -5,12 +5,11 @@
   "mathUrl": "https://sirisaacrewton-glitch.github.io/summa-mathematica/",
   "featured": "beliefs/01-majority-rule",
   "kinds": {
-    "beliefs": { "name": "信念", "ask": "みんなが正しいと思うことは、何に支えられている？" },
+    "beliefs": { "name": "信念", "ask": "「正しい」とすぐ思えるのは、どんな近道を使っているから？" },
     "systems": { "name": "システム", "ask": "当たり前に動く仕組みは、何に強くて何に弱い？" },
     "mechanisms": { "name": "仕組み", "ask": "人や集団は、実際にはどう動く？" }
   },
   "planned": [
-    { "kind": "systems", "title": "選挙民主制は、どこから壊れるか" },
     { "kind": "mechanisms", "title": "同調と、情報の連鎖" }
   ],
   "confidence": {

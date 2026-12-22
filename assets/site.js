@@ -5,15 +5,17 @@
 
   /* 柱の塔 */
   for (const t of $$('.tower')) {
-    const names = JSON.parse(t.dataset.names), svg = $('svg', t), say = $('.say', t);
+    const names = JSON.parse(t.dataset.names), tell = JSON.parse(t.dataset.say || 'null'), svg = $('svg', t), say = $('.say', t);
     const draw = () => {
       const down = names.map((_, i) => $$(`input[data-i="${i}"]`, t).some(x => x.checked));
       const left = names.filter((_, i) => !down[i]);
       $$('.pillar', t).forEach((p, i) => p.classList.toggle('down', down[i]));
       // 板：両端の片方だけが残ると傾き、全部倒れると落ちる
       svg.dataset.state = !left.length ? 'fallen' : left.length > 1 || !down[1] ? 'ok' : down[0] ? 'left' : 'right';
+      const gone = names.filter((_, i) => down[i]);
       say.textContent = left.length === 3 ? '3 本とも立っている。条件を選んでみよう。'
-        : left.length ? `まだ「${left.join('」と「')}」の意味では支えられる。でも、「${names.filter((_, i) => down[i]).join('」や「')}」の意味では、そのままでは言えない。`
+        : tell ? (left.length ? tell[0].replace('{left}', left.join('」と「')).replace('{down}', gone.join('」と「')) : tell[1])
+        : left.length ? `まだ「${left.join('」と「')}」の意味では支えられる。でも、「${gone.join('」や「')}」の意味では、そのままでは言えない。`
         : 'この場面では、3 つのどの意味でも支えられない。ただし、決まった内容が誤りだと決まるわけではない。';
     };
     t.addEventListener('change', draw); draw();
