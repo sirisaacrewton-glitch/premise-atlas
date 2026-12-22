@@ -4,4 +4,4 @@
 
 数学の証明は公開リポジトリ `summa-mathematica` にあり、ここには写さずリンクする。
 
-原稿は Markdown。直したら `node tools/build.js` で HTML を作り直して一緒に commit する（HTML は直接編集しない）。
+原稿は `beliefs/`・`systems/`・`mechanisms/` の Markdown。書式と作り直す手順は `GUIDE.md`。HTML は直接編集せず、作り直して一緒に commit する。
