@@ -16,6 +16,7 @@
 
 - [多数決で決めたことは正しい](beliefs/01-majority-rule.md)（下書き）
 - [選挙民主制は、どこから壊れるか](systems/01-electoral-democracy.md)（下書き）
+- [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
 - 選挙民主制の堅牢性と脆弱性（予定）
 - 同調と情報の連鎖（予定）
 

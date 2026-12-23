@@ -4,6 +4,15 @@
     "\\defeq": "\\mathrel{:=}"
   },
   "items": {
+    "econ:polya-urn-uniform": {
+      "type": "定理",
+      "num": "5.3",
+      "title": "ポリアの壺の極限",
+      "page": "推し活の経済",
+      "url": "06-applied-mathematics/04-mathematical-economics/10-ai-economy/05-oshi-economy.html#econ:polya-urn-uniform",
+      "statement": "壺に赤玉 1 個と白玉 1 個を入れ、「無作為に 1 個取り出し、同じ色の玉を 2 個戻す」ことを $n$ 回繰り返す。赤玉の数を $R_{n}$ とすると\n1. $P(R_{n}=k)=\\frac1{n+1}$（$k=1,\\dots,n+1$）。\n2. 赤玉の割合 $X_{n}\\defeq R_{n}/(n+2)$ の分布は、$n\\to\\infty$ で $[0,1]$ 上の一様分布に収束する（分布関数が各点で収束する）。",
+      "plain": "二人の同じ才能の演者 A（赤）と B（白）がいて、新しいファンは、既存のファンの誰か一人に誘われて同じ演者を推す、とする。最初の数人のファンの偶然が、その後の人気を自己強化的に増幅する。最終的な人気の分け前は、才能が同じでも、0% から 100% のどこにでも同じ確率で落ち着く。人気の差は、才能の差ではなく、歴史の偶然を反映しうる。"
+    },
     "soc:arrow-theorem": {
       "type": "定理",
       "num": "3.7",

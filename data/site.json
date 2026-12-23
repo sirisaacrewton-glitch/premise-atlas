@@ -10,7 +10,6 @@
     "mechanisms": { "name": "仕組み", "ask": "人や集団は、実際にはどう動く？" }
   },
   "planned": [
-    { "kind": "mechanisms", "title": "同調と、情報の連鎖" }
   ],
   "confidence": {
     "A": "本文の該当箇所を読んで確かめた",
