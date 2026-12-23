@@ -10,9 +10,7 @@
     "mechanisms": { "name": "仕組み", "ask": "人や集団は、実際にはどう動く？" }
   },
   "planned": [
-    { "kind": "beliefs", "title": "科学と宗教は、対立するのか" },
-    { "kind": "beliefs", "title": "仏教は、なぜたくさんに分かれたのか" },
-    { "kind": "mechanisms", "title": "「ある」と「知っている」は、どこまで確かか" }
+    { "kind": "mechanisms", "title": "抽象的な考えは、どこから来たのか" }
   ],
   "confidence": {
     "A": "本文の該当箇所を読んで確かめた",
