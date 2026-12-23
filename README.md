@@ -25,6 +25,7 @@
 - [言葉の意味は、どこにあるのか](mechanisms/02-word-meaning.md)（下書き）
 - [考えることは、計算なのか](mechanisms/03-thinking-as-calculation.md)（下書き）
 - [仏教は、なぜたくさんに分かれたのか](mechanisms/04-why-teachings-split.md)（下書き）
+- [抽象的な考えは、どこから来たのか](mechanisms/05-abstraction.md)（下書き）
 - [お金の価値は、どこから壊れるか](systems/02-value-of-money.md)（下書き）
 - [資本主義は、どこから壊れるか](systems/03-capitalism.md)（下書き）
 - [独裁は、どこから壊れるか](systems/04-dictatorship.md)（下書き）
