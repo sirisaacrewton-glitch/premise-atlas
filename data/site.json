@@ -10,9 +10,10 @@
     "mechanisms": { "name": "仕組み", "ask": "人や集団は、実際にはどう動く？" }
   },
   "planned": [
-    { "kind": "beliefs", "title": "数学は、なぜ正しいのか" },
-    { "kind": "beliefs", "title": "人権は、誰から誰を守るのか" },
-    { "kind": "mechanisms", "title": "言葉の意味は、どこにあるのか" }
+    { "kind": "beliefs", "title": "神の存在は、証明できるのか" },
+    { "kind": "beliefs", "title": "科学と宗教は、対立するのか" },
+    { "kind": "systems", "title": "法律は、なぜあいまいに書くのか" },
+    { "kind": "mechanisms", "title": "考えることは、計算なのか" }
   ],
   "confidence": {
     "A": "本文の該当箇所を読んで確かめた",

@@ -15,8 +15,11 @@
 ## ページ
 
 - [多数決で決めたことは正しい](beliefs/01-majority-rule.md)（下書き）
+- [人権は、誰から誰を守るのか](beliefs/02-human-rights.md)（下書き）
+- [数学は、なぜ正しいのか](beliefs/03-mathematics.md)（下書き）
 - [選挙民主制は、どこから壊れるか](systems/01-electoral-democracy.md)（下書き）
 - [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
+- [言葉の意味は、どこにあるのか](mechanisms/02-word-meaning.md)（下書き）
 - [お金の価値は、どこから壊れるか](systems/02-value-of-money.md)（下書き）
 - [資本主義は、どこから壊れるか](systems/03-capitalism.md)（下書き）
 - [独裁は、どこから壊れるか](systems/04-dictatorship.md)（下書き）

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数学は、なぜ正しいのか | 前提の地図</title><meta name="description" content="三角形の角の和は 180 度。学校で、誰もがそう習う。ところが地球の上に大きな三角形を描くと、270 度になることがある。数学は、間違っていたのだろうか。">
+<meta property="og:title" content="数学は、なぜ正しいのか | 前提の地図"><meta property="og:description" content="三角形の角の和は 180 度。学校で、誰もがそう習う。ところが地球の上に大きな三角形を描くと、270 度になることがある。数学は、間違っていたのだろうか。"><meta property="og:type" content="article"><meta property="og:site_name" content="前提の地図"><meta property="og:url" content="https://sirisaacrewton-glitch.github.io/premise-atlas/beliefs/03-mathematics.html"><meta property="og:image" content="https://sirisaacrewton-glitch.github.io/premise-atlas/assets/share/03-mathematics.png?v=c2fcff71"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17161a" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../assets/style.css?v=5ec16069">
+</head><body data-up="../">
+<div class="bar"><div class="wrap"><a class="brand" href="../index.html"><img src="../assets/icon.svg" alt="" width="28" height="28">前提の地図</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
+
+<header class="hero"><div class="wrap split"><div><p class="kind">信念</p><h1><span>数学は、</span><span>なぜ</span><span>正しいのか</span></h1><p class="hook">三角形の角の和は 180 度。学校で、誰もがそう習う。ところが地球の上に大きな三角形を描くと、270 度になることがある。数学は、間違っていたのだろうか。</p><p class="notice">下書き（2026-12-23）。典拠 12 件のうち 6 件は、本文の該当箇所を読んで確かめました。まだの 6 件には印をつけています。</p></div><section class="tower" aria-label="前提の塔" data-names="[&quot;公理&quot;,&quot;証明&quot;,&quot;適用&quot;]" data-say="[&quot;「{down}」の柱が折れた。計算は合っている。答えが合っているかは、別の話になった。&quot;,&quot;式だけが残った。何について正しいのか、もう誰も言えない。&quot;]">
+<svg viewBox="0 0 420 330" role="img" aria-label="「数学は、なぜ正しいのか」という板を、公理・証明・適用の 3 本の柱が支える図"><g class="pillar p0" data-i="0"><rect x="60" y="112" width="64" height="180"/><path d="M106 112h18v180h-18z" class="shade"/><path d="M52 276h80v16h-80zM52 112h80v14h-80z"/><text text-anchor="middle"><tspan x="92" y="191">公</tspan><tspan x="92" y="225">理</tspan></text></g><g class="pillar p1" data-i="1"><rect x="178" y="112" width="64" height="180"/><path d="M224 112h18v180h-18z" class="shade"/><path d="M170 276h80v16h-80zM170 112h80v14h-80z"/><text text-anchor="middle"><tspan x="210" y="191">証</tspan><tspan x="210" y="225">明</tspan></text></g><g class="pillar p2" data-i="2"><rect x="296" y="112" width="64" height="180"/><path d="M342 112h18v180h-18z" class="shade"/><path d="M288 276h80v16h-80zM288 112h80v14h-80z"/><text text-anchor="middle"><tspan x="328" y="191">適</tspan><tspan x="328" y="225">用</tspan></text></g><path class="ground" d="M-900 292h2220v38H-900z"/><g class="slab"><rect x="24" y="52" width="372" height="60"/><path class="shade" d="M24 98h372v14H24z"/><text x="210" y="86" text-anchor="middle">数学だから正しい</text></g></svg>
+<div class="ctl"><p class="ask">こうなると、どの柱が倒れる？</p><fieldset class="p0"><legend>出発点を、受け入れられる</legend><label><input type="checkbox" data-i="0" id="brk-0-0"><span>出発点が、互いに矛盾している</span></label><label><input type="checkbox" data-i="0" id="brk-0-1"><span>別の出発点を選ぶ人がいる</span></label></fieldset><fieldset class="p1"><legend>一歩一歩が、正しくつながる</legend><label><input type="checkbox" data-i="1" id="brk-1-0"><span>長すぎて、誰も最後まで確かめられない</span></label><label><input type="checkbox" data-i="1" id="brk-1-1"><span>「明らか」と書かれた所が、違っている</span></label></fieldset><fieldset class="p2"><legend>現実が、その前提に当てはまる</legend><label><input type="checkbox" data-i="2" id="brk-2-0"><span>数えるものが、くっついたり消えたりする</span></label><label><input type="checkbox" data-i="2" id="brk-2-1"><span>測り方が、知りたいこととずれている</span></label></fieldset><p class="say" role="status">3 本とも立っている。条件を選んでみよう。</p></div></section></div></header>
+<nav class="toc" aria-label="目次"><div class="scroll"><a href="#point">要点</a><a href="#what">正しいとは</a><a href="#history">経緯</a><a href="#axiom">柱 1 公理</a><a href="#proof">柱 2 証明</a><a href="#apply">柱 3 適用</a><a href="#strong">なぜ丈夫か</a><a href="#views">数学とは何か</a><a href="#human">人間の側</a><a href="#break">間違える順番</a><a href="#links">つながり</a><a href="#weak">この分析の弱点</a><a href="#sources">典拠</a></div></nav>
+<main class="prose"><h2 id="point">要点</h2>
+<blockquote>
+<p>1 + 1 = 2。では、雨粒 1 つと雨粒 1 つをくっつけたら、いくつでしょう。</p>
+</blockquote>
+<ul>
+<li>数学の確かさは、「<strong>もし、この前提が成り立つなら</strong>」の確かさである。その範囲では、人間が持つ知識の中で、おそらく最も堅い。</li>
+<li>いちばん弱いのは、証明ではない。<strong>前提が現実に当てはまる</strong>という、数学の外の一歩である。</li>
+<li>前提（公理）は、神から与えられたものでも、好きに決めたものでもない。<strong>何が導けるか、使えるか</strong>を見ながら選ばれてきた。</li>
+<li>ゲーデルの定理は「数学は信用できない」とは言っていない。「<strong>証明できない真理がある</strong>」という言い方も、誤解を招く。</li>
+<li>だから、ニュースで「数学的に証明された」と聞いたら、証明を疑う前に、<strong>前提を聞く</strong>のがよい。</li>
+</ul>
+<h2 id="what">数学で「正しい」とは何か</h2>
+<blockquote>
+<p>将棋で「この手は反則です」と言うとき、宇宙の法則の話はしていません。では、「2 は偶数です」は？</p>
+</blockquote>
+<p>「正しい」には、少なくとも三つの意味が混ざっている。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>意味</th>
+<th>問い</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="意味">導ける</td>
+<td data-l="問い">公理から、決まりどおりに出てくるか</td>
+<td data-l="例">平行線の公理から、角の和が 180 度になる</td>
+</tr>
+<tr>
+<td data-l="意味">真である</td>
+<td data-l="問い">その言葉が語る世界で、成り立っているか</td>
+<td data-l="例">どの偶数も、2 で割り切れる</td>
+</tr>
+<tr>
+<td data-l="意味">当てはまる</td>
+<td data-l="問い">現実の物事が、その通りになるか</td>
+<td data-l="例">机の上の紙の三角形を測ると、約 180 度</td>
+</tr>
+</tbody></table></div>
+<p>一つ目から三つ目へは、<strong>自動では進めない</strong>。このページの三本の柱は、その階段である。</p>
+<h2 id="history">どうやって、数学は「正しさの見本」になったか</h2>
+<blockquote>
+<p>2000 年の間、多くの人が「これだけは疑えない」と思っていたことが、一つの仮定にすぎなかったら。</p>
+</blockquote>
+<p><strong>紀元前 300 年ごろ、ユークリッド：少しの前提から、全部を。</strong> 幾何学を、いくつかの前提から順に導く形にまとめた。近代の哲学者たちは、デカルトもスピノザもカントも、これを<strong>確実な知識の手本</strong>と見なした <span class="nb"><a class="src cA" href="#src-A1" data-card="src-A1" aria-label="典拠 A1">A1</a>。</span>法律も、神学も、倫理も、「幾何学のように」証明できるかもしれない。そう夢見られた。</p>
+<p><strong>五つ目の前提だけが、長かった。</strong> 平行線についての前提は、ほかと違って、明らかには見えなかった。多くの人が、残りの前提から証明しようとした。18 世紀、サッケーリは、これを<strong>否定して矛盾を探した</strong>。次々と奇妙な結論が出た。最後に彼は、「直線の性質に反する」と言って終わりにした。だが、その「性質」こそが、<strong>証明したかったこと</strong>だった <span class="nb"><a class="src cA" href="#src-A1" data-card="src-A1" aria-label="典拠 A1">A1</a>。</span></p>
+<p><strong>1820 年代：矛盾は、出なかった。</strong> ロバチェフスキーとボヤイは、否定したまま進み、<strong>もう一つの幾何学</strong>を作った。ロバチェフスキーは、星々を結ぶ大きな三角形の角の和を計算して、どちらが本当かを確かめようともした。答えは出なかった <span class="nb"><a class="src cA" href="#src-A1" data-card="src-A1" aria-label="典拠 A1">A1</a>。</span>ガウスも同じ考えを持っていたが、騒ぎを恐れて発表しなかったという <span class="nb"><a class="src cA" href="#src-A1" data-card="src-A1" aria-label="典拠 A1">A1</a>。</span></p>
+<p><strong>これで、数学と現実が離れた。</strong> どちらの幾何学も、証明としては正しい。空間がどちらの形をしているかは、<strong>測ってみるしかない</strong>問いになった。</p>
+<p><strong>1902 年：出発点が、壊れた。</strong> フレーゲは、算術を論理から導こうとしていた。ラッセルは一通の手紙で、その前提の一つから<strong>矛盾が出る</strong>ことを示した <span class="nb"><a class="src cA" href="#src-A2" data-card="src-A2" aria-label="典拠 A2">A2</a>。</span>明らかに見えた前提が、矛盾していたのである。</p>
+<p><strong>1920 年代：ヒルベルトの計画。</strong> ならば、数学全体を公理の形に書き直し、<strong>矛盾が出ないことを、確かな方法だけで証明しよう</strong>。1931 年のゲーデルの結果は、この計画がもとの形では実行できないことを示した、と一般に理解されている <span class="nb"><a class="src cA" href="#src-A3" data-card="src-A3" aria-label="典拠 A3">A3</a>。</span></p>
+<h2 id="axiom">柱 1：出発点を、受け入れられる</h2>
+<blockquote>
+<p>「点と点を結ぶ直線は、1 本だけ」。本当に？　北極と南極を結ぶ、最短の道は何本ありますか。</p>
+</blockquote>
+<h3 id="s5">最も強い論証</h3>
+<p>公理は、誰でも認める明らかなことである。明らかなことから正しく導いたのだから、結論も疑えない。</p>
+<h3 id="s6">前提を試す：地球の上の三角形</h3>
+<p>北極から、赤道までまっすぐ下りる。右へ曲がって、赤道を地球の 4 分の 1 だけ進む。また曲がって、北極へ戻る。角は、<strong>三つとも 90 度</strong>である。</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mn>90</mn><mo lspace="0em" rspace="0em">∘</mo></msup><mo>+</mo><msup><mn>90</mn><mo lspace="0em" rspace="0em">∘</mo></msup><mo>+</mo><msup><mn>90</mn><mo lspace="0em" rspace="0em">∘</mo></msup><mo>=</mo><msup><mn>270</mn><mo lspace="0em" rspace="0em">∘</mo></msup></mrow><annotation encoding="application/x-tex">90^{\circ}+90^{\circ}+90^{\circ}=270^{\circ}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8074em;vertical-align:-0.0833em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8074em;vertical-align:-0.0833em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7241em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7241em;"></span><span class="mord">27</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></span>
+<p>「角の和は 180 度」は、間違っていない。<strong>平らな面の上なら</strong>、という前提が、言われていなかっただけである。</p>
+<h3 id="s7">公理は、どうやって選ばれるのか</h3>
+<p>「明らかだから」だけではない。現代の数学で広く使われる公理の一つに、<strong>選択公理</strong>がある。1904 年にツェルメロがはっきりと書いた。この公理からは、とても奇妙なことが導ける。中身の詰まった球を、<strong>有限個に切り分けて組み直すと、同じ大きさの球が二つ</strong>できる <span class="nb"><a class="src cA" href="#src-A4" data-card="src-A4" aria-label="典拠 A4">A4</a>。</span></p>
+<p>それでも、多くの数学者はこの公理を使う。理由は、二つの種類がある。</p>
+<ul>
+<li><strong>内側の理由</strong>：考えてみると、もっともらしい。</li>
+<li><strong>外側の理由</strong>：それを認めると、多くのことがうまく説明できる。</li>
+</ul>
+<p>ゲーデルは、二つ目も本物の理由になると考えた。物理の理論が、うまくいくことで信用されるのに似ている <span class="nb"><a class="src cA" href="#src-A2" data-card="src-A2" aria-label="典拠 A2">A2</a>。</span><strong>公理選びは、好みでも、天の声でもない。長い使い心地の試験である。</strong></p>
+<p>選択公理については、ほかの公理が矛盾していないなら、これを加えても<strong>矛盾しない</strong>ことが証明されている <span class="nb"><a class="src cA" href="#src-A4" data-card="src-A4" aria-label="典拠 A4">A4</a>。</span>安心できるのは「もし」の形でだけ、という点は変わらない。</p>
+<h3 id="s8">ゲーデルの定理が、言っていること</h3>
+<figure class="mq" id="q-pt-godel-first"><figcaption><span>数学サイトから引用</span><strong>ゲーデルの第一不完全性定理</strong></figcaption>
+<p>算術の基本的な計算ができ、公理を機械的に数え上げられる理論は、正しい限り、証明も反証もできない文をもつ。「自分は証明できない」と言う文がその例で、実際に正しい。</p>
+<details><summary>正確な主張（定理 17.8）</summary><p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">Q</mi></mrow><annotation encoding="application/x-tex">\mathsf{Q}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8194em;vertical-align:-0.125em;"></span><span class="mord mathsf">Q</span></span></span></span> を含む <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">L</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathcal{L}_{\mathrm{ar}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">ar</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> の理論、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">x</mi></mrow><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Ax}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">Ax</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> は Σ 論理式、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> のゲーデル文とする。</p>
+<ol>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">x</mi></mrow><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Ax}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">Ax</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> が 公理についての条件 を満たし、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> が無矛盾なら、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>⊬</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">T\nvdash G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel amsrm">⊬</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span>。</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">x</mi></mrow><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Ax}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">Ax</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> が 公理についての条件 を満たし、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> が Σ 健全なら、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>⊬</mo><mi mathvariant="normal">¬</mi><mi>G</mi></mrow><annotation encoding="application/x-tex">T\nvdash\neg G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel amsrm">⊬</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">¬</span><span class="mord mathnormal">G</span></span></span></span>。</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> が 公理についての条件 を満たし、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> が ω 無矛盾なら、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">w</mi></mrow><mi>T</mi><mi mathvariant="sans-serif">s</mi></msubsup></mrow><annotation encoding="application/x-tex">\mathrm{Bew}^{\mathsf{s}}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9943em;vertical-align:-0.247em;"></span><span class="mord"><span class="mord"><span class="mord mathrm" style="margin-right:0.0139em;">Bew</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7473em;"><span style="top:-2.453em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span></span> についてのゲーデル文 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>G</mi><mi mathvariant="sans-serif">s</mi></msup></mrow><annotation encoding="application/x-tex">G^{\mathsf{s}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span></span></span></span></span></span></span></span>（<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">Q</mi><mo>⊢</mo><msup><mi>G</mi><mi mathvariant="sans-serif">s</mi></msup><mo>↔</mo><mi mathvariant="normal">¬</mi><msubsup><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">w</mi></mrow><mi>T</mi><mi mathvariant="sans-serif">s</mi></msubsup><mo stretchy="false">(</mo><mo><mi mathvariant="normal">⌜</mi></mo><msup><mi>G</mi><mi mathvariant="sans-serif">s</mi></msup><mo><mi mathvariant="normal">⌝</mi></mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{Q}\vdash G^{\mathsf{s}}\leftrightarrow\neg\mathrm{Bew}^{\mathsf{s}}_{T}(\Godel{G^{\mathsf{s}}})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8194em;vertical-align:-0.125em;"></span><span class="mord mathsf">Q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⊢</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↔</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">¬</span><span class="mord"><span class="mord"><span class="mord mathrm" style="margin-right:0.0139em;">Bew</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7473em;"><span style="top:-2.453em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mopen amsrm">┌</span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span></span></span></span></span><span class="mclose amsrm">┐</span><span class="mclose">)</span></span></span></span>。条件の使われ方）について、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>⊬</mo><msup><mi>G</mi><mi mathvariant="sans-serif">s</mi></msup></mrow><annotation encoding="application/x-tex">T\nvdash G^{\mathsf{s}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel amsrm">⊬</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span></span></span></span></span></span></span></span> かつ <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>⊬</mo><mi mathvariant="normal">¬</mi><msup><mi>G</mi><mi mathvariant="sans-serif">s</mi></msup></mrow><annotation encoding="application/x-tex">T\nvdash\neg G^{\mathsf{s}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel amsrm">⊬</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">¬</span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">s</span></span></span></span></span></span></span></span></span></span></span></span>。この項では <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">x</mi></mrow><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Ax}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">Ax</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> は使わない。</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">x</mi></mrow><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Ax}_{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">Ax</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> が <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> の公理をちょうど定め、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> が無矛盾なら、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">N</mi><mo>⊨</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">\mathcal{N}\models G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.999em;vertical-align:-0.249em;"></span><span class="mord mathcal" style="margin-right:0.1474em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⊨</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span>。</li>
+</ol>
+<p>1〜3 は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> の導出可能性についてのメタ理論の主張、4 は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">N</mi></mrow><annotation encoding="application/x-tex">\mathcal{N}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathcal" style="margin-right:0.1474em;">N</span></span></span></span> での真偽についてのメタ理論の主張である。<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> が真であることは <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> の定理ではない。</p>
+</details>
+<a class="go" href="https://sirisaacrewton-glitch.github.io/summa-mathematica/01-foundations/05-proof-theory/02-incompleteness/17-first-incompleteness.html#pt:godel-first">証明を読む</a></figure>
+<p>日常の言葉にすると、こうなる。ある程度の算数ができる、<strong>決まった一つの体系</strong>を選ぶ。それが矛盾していないなら、その体系の中では、正しいとも間違いとも証明できない文がある。</p>
+<p>よくある誤解を、三つ直しておく。</p>
+<ul>
+<li><strong>「証明できない真理がある」ではない。</strong> その体系では証明できない、というだけである。別の体系でなら証明できる <span class="nb"><a class="src cA" href="#src-A5" data-card="src-A5" aria-label="典拠 A5">A5</a>。</span></li>
+<li><strong>「だから人間は機械に勝る」とは言えない。</strong> 定理は、人間の心について何も言っていない。</li>
+<li><strong>「だから数学も宗教と同じだ」とは言えない。</strong> 決められない文があることと、決められた文が怪しいことは、別である。</li>
+</ul>
+<h2 id="proof">柱 2：一歩一歩が、正しくつながる</h2>
+<blockquote>
+<p>100 人の列で伝言ゲームをします。一人が 99% 正しく伝えるなら、最後まで正しく届く見込みは、どれくらいでしょう。</p>
+</blockquote>
+<h3 id="s10">最も強い論証</h3>
+<p>正しい前提から、正しい決まりで進めば、必ず正しい所に着く。これは願いではなく、証明された定理である（<a class="ml" href="https://sirisaacrewton-glitch.github.io/summa-mathematica/01-foundations/01-general-logic/02-first-order-logic/05-soundness.html#logic:soundness" data-card="math-logic-soundness">一階論理の健全性定理</a>）。</p>
+<h3 id="s11">崩れ方：定理は無敵でも、人は間違える</h3>
+<p>伝言ゲームの答えは、約 37% である。</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mn>0.99</mn><mn>100</mn></msup><mo>≈</mo><mn>0.37</mn></mrow><annotation encoding="application/x-tex">0.99^{100}\approx 0.37</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8641em;"></span><span class="mord">0.9</span><span class="mord"><span class="mord">9</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">100</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.37</span></span></span></span></span>
+<p>長い証明も、これに似ている。</p>
+<p><strong>7 年間、気づかれなかった誤り。</strong> 一流の数学者ヴォエヴォドスキーは、自分が発表した論文の誤りを、7 年後に見つけた。結果は救えた。だが、この経験は彼を不安にさせ、<strong>証明を計算機で確かめる</strong>研究へ向かわせた <span class="nb"><a class="src cC" href="#src-C1" data-card="src-C1" aria-label="典拠 C1">C1</a>。</span></p>
+<p><strong>審査員が、力尽きた証明。</strong> 球をいちばん詰めて並べる方法についての予想（ケプラー予想）が、計算機を大量に使って証明された。12 人の審査員は何年も調べ、「99% 確か」と言ったと伝えられる <span class="nb"><a class="src cC" href="#src-C2" data-card="src-C2" aria-label="典拠 C2">C2</a>。</span>残りの 1% を埋めるため、証明の全部を計算機が確かめられる形に書き直す作業が行われ、2014 年に終わった <span class="nb"><a class="src cB" href="#src-B1" data-card="src-B1" aria-label="典拠 B1">B1</a></span><span class="nb"><a class="src cC" href="#src-C2" data-card="src-C2" aria-label="典拠 C2">C2</a>。</span></p>
+<p>ここで、注意がいる。計算機で確かめても、「<strong>その式が、言いたかったことを表しているか</strong>」は、人が確かめるしかない。</p>
+<h3 id="s12">それでも、ほかの知識よりは堅い</h3>
+<p>数学の誤りには、よい性質がある。<strong>どこが間違っているかを、指させる</strong>。反対する人も、同じ行を見て話せる。間違いが見つかると、たいてい全員が認める。こういう分野は、ほかにはあまりない。</p>
+<h2 id="apply">柱 3：現実が、その前提に当てはまる</h2>
+<blockquote>
+<p>1 時間に 1 人が 1 個の荷物を運ぶ。では、60 人いれば、1 個の荷物は 1 分で運べますか。</p>
+</blockquote>
+<h3 id="s14">最も強い論証</h3>
+<p>橋は落ちず、飛行機は飛び、暗号は守られている。数学が現実に当てはまらないなら、こんなことは起こらない。</p>
+<p>この論証は強い。哲学にも、最良の科学に数学が<strong>欠かせない</strong>以上、数学の対象もあると認めるべきだ、という議論がある <span class="nb"><a class="src cA" href="#src-A2" data-card="src-A2" aria-label="典拠 A2">A2</a>。</span></p>
+<h3 id="s15">崩れ方：正しい計算を、違うものに使う</h3>
+<p>数学は、「りんご」を知らない。「1 つずつ数えられて、勝手に増えたり消えたりしないもの」について語るだけである。雨粒は、その前提を破る。<strong>1 + 1 = 2 が間違ったのではない。雨粒が、1 ではなかった。</strong></p>
+<p>同じことが、もっと見えにくい形で起こる。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>よく聞く言い方</th>
+<th>隠れた前提</th>
+<th>外れると</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="よく聞く言い方">「1000 年に 1 度の損失だ」</td>
+<td data-l="隠れた前提">出来事が、互いに無関係に起こる</td>
+<td data-l="外れると">みんなが同時に売ると、すぐに起こる</td>
+</tr>
+<tr>
+<td data-l="よく聞く言い方">「99% 正しい検査で陽性だった。だから 99% 病気だ」</td>
+<td data-l="隠れた前提">病気の人が、十分に多い</td>
+<td data-l="外れると">めずらしい病気なら、ほとんどが間違い</td>
+</tr>
+<tr>
+<td data-l="よく聞く言い方">「多数決なら正解に近づく」</td>
+<td data-l="隠れた前提">判断が独立で、正しい側に傾いている</td>
+<td data-l="外れると"><a href="../beliefs/01-majority-rule.html">人数が増えるほど、間違いが固まる</a></td>
+</tr>
+</tbody></table></div>
+<p>二つ目を、数えてみよう。1 万人に 1 人の病気がある。検査は、病気の人も、そうでない人も、99% 正しく見分ける。100 万人が検査を受ける。</p>
+<ul>
+<li>病気の人は 100 人。そのうち <strong>99 人</strong>が陽性になる。</li>
+<li>病気でない人は 999,900 人。その 1%、<strong>9,999 人</strong>も陽性になる。</li>
+<li>陽性の人のうち、本当に病気なのは、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>99</mn><mo>+</mo><mn>9999</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">99/(99+9999)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">99/</span><span class="mopen">(</span><span class="mord">99</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">9999</span><span class="mclose">)</span></span></span></span>、約 <strong>1%</strong> である。</li>
+</ul>
+<p>計算に、間違いはない。間違いは、<strong>問いを取り違えた</strong>所にある。</p>
+<h3 id="s16">当てはまるかは、測って決める</h3>
+<p>ロバチェフスキーが星で試そうとした問いは、100 年ほど後に形を変えて生き返った。いま、位置を知らせる GPS の衛星では、時計の進み方が地上とずれる。重力と速さのためである。このずれを<strong>計算に入れないと、システムは動かない</strong> <span class="nb"><a class="src cA" href="#src-A6" data-card="src-A6" aria-label="典拠 A6">A6</a>。</span>まっすぐで平らで、どこでも同じ時間が流れる、という前提は、スマートフォンの地図の中で、毎日直されている。</p>
+<h2 id="strong">それでも、数学はなぜ丈夫か</h2>
+<blockquote>
+<p>2000 年前の医学の本は、薬にはなりません。2000 年前の幾何学の本は、今日も使えます。</p>
+</blockquote>
+<ul>
+<li><strong>「もし」を、はっきり書くから。</strong> 前提が外れても、定理は捨てなくてよい。「平らな面では」と書き足せば、また使える。</li>
+<li><strong>誰でも、確かめ直せるから。</strong> 身分も国も関係ない。</li>
+<li><strong>壊れ方が、小さいから。</strong> フレーゲの体系から矛盾が出ても、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2+2=4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> は揺れなかった。土台を取り替えても、上の建物の大部分は残った。</li>
+<li><strong>別の道から、同じ答えに着くから。</strong> 大事な定理には、何通りもの証明がある。</li>
+</ul>
+<p>三つ目は、考えてみると不思議である。建物は、土台の上に立つ。だが数学では、<strong>建物のほうが先に信用されていて、土台はそれを支えられるように選ばれた</strong>ようにも見える（筆者の見方である）。</p>
+<h2 id="views">結局、数学とは何なのか</h2>
+<blockquote>
+<p>円周率は、人間がいなくても 3.14… でしょうか。</p>
+</blockquote>
+<p>いろいろな「主義」がある。混乱するのは、<strong>違う問いへの答え</strong>だからである。表への割り当ては、筆者による。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>問い</th>
+<th>立場</th>
+<th>一言で</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="問い">数や図形は、<strong>ある</strong>のか</td>
+<td data-l="立場">プラトン主義</td>
+<td data-l="一言で">ある。見つけるものだ</td>
+</tr>
+<tr>
+<td data-l="問い"></td>
+<td data-l="立場">唯名論</td>
+<td data-l="一言で">ない。便利な言い方だ</td>
+</tr>
+<tr>
+<td data-l="問い"></td>
+<td data-l="立場">構造主義</td>
+<td data-l="一言で">物ではなく、<strong>関係の形</strong>がある</td>
+</tr>
+<tr>
+<td data-l="問い">土台は<strong>何か</strong></td>
+<td data-l="立場">論理主義</td>
+<td data-l="一言で">論理である</td>
+</tr>
+<tr>
+<td data-l="問い"></td>
+<td data-l="立場">形式主義</td>
+<td data-l="一言で">決まりに従う、記号の操作である</td>
+</tr>
+<tr>
+<td data-l="問い"></td>
+<td data-l="立場">直観主義</td>
+<td data-l="一言で">心の中で組み立てたものである</td>
+</tr>
+<tr>
+<td data-l="問い">どうやって<strong>知る</strong>のか</td>
+<td data-l="立場">合理主義</td>
+<td data-l="一言で">考えることで</td>
+</tr>
+<tr>
+<td data-l="問い"></td>
+<td data-l="立場">経験主義</td>
+<td data-l="一言で">結局は、世界に試されて</td>
+</tr>
+</tbody></table></div>
+<p><strong>公理的方法は、どれでもない。</strong> 前提をはっきり書いて導く、という<strong>書き方</strong>であって、どの立場の人も使える。</p>
+<p>このページの結論は、どの立場をとっても変わらない。「もし」の部分が堅いこと、「当てはまる」の部分が弱いことは、数が天にあっても、紙の上だけにあっても同じである。</p>
+<h2 id="human">人間の側の事情</h2>
+<blockquote>
+<p>皿に 3 個と 7 個。数えなくても、多いほうがわかります。17 個と 18 個なら？</p>
+</blockquote>
+<p><strong>数の感覚は、生まれたときからある。</strong> 生まれたばかりの赤ちゃんが、4 から 18 個の物の絵と、同じ回数の音とを、<strong>数で結びつけた</strong>という実験がある <span class="nb"><a class="src cB" href="#src-B2" data-card="src-B2" aria-label="典拠 B2">B2</a>。</span></p>
+<p><strong>けれど、「ぴったり」は学ぶものらしい。</strong> 5 より大きい数の言葉を持たない、アマゾンのムンドゥルクの人々は、大きな数の<strong>だいたいの</strong>比較や足し算ができた。しかし、4 や 5 を超える<strong>正確な</strong>計算はできなかった <span class="nb"><a class="src cB" href="#src-B3" data-card="src-B3" aria-label="典拠 B3">B3</a>。</span>だいたいの数は生まれつきで、正確な数は言葉と文化の発明かもしれない。</p>
+<p><strong>数学者の脳は、言葉の場所をあまり使っていなかった。</strong> 高度な数学の文の真偽を考えるとき、専門家の脳では、数や式に関わる場所が働き、言語に関わる場所は使われなかった <span class="nb"><a class="src cB" href="#src-B4" data-card="src-B4" aria-label="典拠 B4">B4</a>。</span>数学は「記号のおしゃべり」ではなく、数や空間の古い感覚を<strong>鍛え上げたもの</strong>かもしれない。</p>
+<p><strong>ここから言えないこと。</strong> 「生まれつきの感覚に基づく。だから数学は真だ」とは言えない。私たちの空間の感覚は、平らな世界に合っている。そして、宇宙はそうではなかった。</p>
+<h2 id="break">間違える順番</h2>
+<blockquote>
+<p>数字が出てくると、急に反論しにくくなりませんか。</p>
+</blockquote>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>何が起こるか</th>
+<th>気づく方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="段階">1</td>
+<td data-l="何が起こるか">現実を、数に置き換える</td>
+<td data-l="気づく方法">何を捨てたかを聞く</td>
+</tr>
+<tr>
+<td data-l="段階">2</td>
+<td data-l="何が起こるか">前提を、一度だけ小さく書く</td>
+<td data-l="気づく方法">前提を声に出して読む</td>
+</tr>
+<tr>
+<td data-l="段階">3</td>
+<td data-l="何が起こるか">正しく計算する</td>
+<td data-l="気づく方法">（ここは、ふつう正しい）</td>
+</tr>
+<tr>
+<td data-l="段階">4</td>
+<td data-l="何が起こるか">前提を忘れて、結論だけが広まる</td>
+<td data-l="気づく方法">「もし何が成り立つなら？」と聞く</td>
+</tr>
+<tr>
+<td data-l="段階">5</td>
+<td data-l="何が起こるか">「数学的に正しい」が、反論を黙らせる</td>
+<td data-l="気づく方法">3 と 4 を分ける</td>
+</tr>
+</tbody></table></div>
+<h3 id="check">立ち止まるための問い</h3>
+<ol>
+<li>その結論は、「<strong>もし、何が成り立つなら</strong>」の話か。</li>
+<li>その前提は、誰が、どうやって確かめたか。</li>
+<li>数えているものは、<strong>足してよい</strong>ものか。混ざったり、つながったりしないか。</li>
+<li>前提を少し変えたら、結論は少し変わるか、<strong>ひっくり返るか</strong>。</li>
+</ol>
+<h2 id="links">ほかのページとのつながり</h2>
+<blockquote>
+<p>このサイトのどのページも、実は、同じことをしています。</p>
+</blockquote>
+<ul>
+<li><a href="../beliefs/01-majority-rule.html">多数決で決めたことは正しい</a>：陪審定理は正しい。壊れるのは、「判断が独立である」という前提のほうだった。</li>
+<li><a href="../systems/02-value-of-money.html">お金の価値は、どこから壊れるか</a>：「最後の日」の理屈は、全員が先を読むという前提の上でだけ正しい。</li>
+<li><a href="../mechanisms/02-word-meaning.html">言葉の意味は、どこにあるのか</a>：数学は、言葉のずれを減らすために、使い方だけを約束する。代わりに、世界との接点は自分でつなぐことになる。</li>
+</ul>
+<h2 id="weak">この分析の弱点</h2>
+<ul>
+<li><strong>「いちばん弱いのは適用だ」は、数学を信じる側に有利な整理である。</strong> 「当てはまらなかったのは現実のせいだ」と言えば、数学は決して負けない。そう言い続けてよいのかは、本当の問いとして残る。</li>
+<li><strong>「前提を取り替えても、数学の大部分は残る」は、筆者の見立てである。</strong> 直観主義のように、論理の決まりまで変えると、失われる定理もある。</li>
+<li><strong>立場の紹介は、とても短い。</strong> どの立場にも、もっと強い言い分がある。</li>
+<li><strong>ヴォエヴォドスキーとケプラー予想の話は、一部が二次資料による</strong> <span class="nb"><a class="src cC" href="#src-C1" data-card="src-C1" aria-label="典拠 C1">C1</a></span><span class="nb"><a class="src cC" href="#src-C2" data-card="src-C2" aria-label="典拠 C2">C2</a>。</span></li>
+<li><strong>赤ちゃんやムンドゥルクの実験の解釈には、議論がありうる。</strong> 要旨だけを読んだ。</li>
+</ul>
+
+<h2 id="sources">典拠</h2><ul class="conf"><li><b class="src cA">A</b>本文の該当箇所を読んで確かめた<strong>6件</strong></li><li><b class="src cB">B</b>原文の引用か、論文の要旨で確かめた<strong>4件</strong></li><li><b class="src cC">C</b>二次資料の要約だけを見た<strong>2件</strong></li><li><b class="src cD">D</b>まだ確かめていない<strong>0件</strong></li></ul><p>確認日はすべて 2026-12-23。数学の定理は、このノートと同じ作者の Summa Mathematica で証明を読める（独立した典拠ではない）。脳と心理の論文の要旨は PubMed で確かめた。</p>
+<ol class="srcs"><li id="src-A1"><b class="src cA">A1</b><div>&quot;Nineteenth Century Geometry&quot;, <em>Stanford Encyclopedia of Philosophy</em>。<a href="https://plato.stanford.edu/entries/geometry-19th/">本文</a></div></li>
+<li id="src-A2"><b class="src cA">A2</b><div>&quot;Philosophy of Mathematics&quot;, <em>Stanford Encyclopedia of Philosophy</em>。<a href="https://plato.stanford.edu/entries/philosophy-mathematics/">本文</a></div></li>
+<li id="src-A3"><b class="src cA">A3</b><div>&quot;Hilbert&#39;s Program&quot;, <em>Stanford Encyclopedia of Philosophy</em>。<a href="https://plato.stanford.edu/entries/hilbert-program/">本文</a></div></li>
+<li id="src-A4"><b class="src cA">A4</b><div>&quot;The Axiom of Choice&quot;, <em>Stanford Encyclopedia of Philosophy</em>。<a href="https://plato.stanford.edu/entries/axiom-choice/">本文</a></div></li>
+<li id="src-A5"><b class="src cA">A5</b><div>&quot;Gödel&#39;s Incompleteness Theorems&quot;, <em>Stanford Encyclopedia of Philosophy</em>。<a href="https://plato.stanford.edu/entries/goedel-incompleteness/">本文</a></div></li>
+<li id="src-A6"><b class="src cA">A6</b><div>N. Ashby, &quot;Relativity in the Global Positioning System&quot;, <em>Living Reviews in Relativity</em> 6, 2003。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/">本文</a></div></li>
+<li id="src-B1"><b class="src cB">B1</b><div>T. Hales ほか, &quot;A Formal Proof of the Kepler Conjecture&quot;, <em>Forum of Mathematics, Pi</em> 5, e2, 2017。<a href="https://arxiv.org/abs/1501.02155">要旨</a></div></li>
+<li id="src-B2"><b class="src cB">B2</b><div>V. Izard ほか, &quot;Newborn infants perceive abstract numbers&quot;, <em>PNAS</em> 106(25), 10382–10385, 2009。<a href="https://doi.org/10.1073/pnas.0812142106">DOI</a></div></li>
+<li id="src-B3"><b class="src cB">B3</b><div>P. Pica ほか, &quot;Exact and approximate arithmetic in an Amazonian indigene group&quot;, <em>Science</em> 306, 499–503, 2004。<a href="https://doi.org/10.1126/science.1102085">DOI</a></div></li>
+<li id="src-B4"><b class="src cB">B4</b><div>M. Amalric, S. Dehaene, &quot;Origins of the brain networks for advanced mathematics in expert mathematicians&quot;, <em>PNAS</em> 113(18), 4909–4917, 2016。<a href="https://doi.org/10.1073/pnas.1603205113">DOI</a></div></li>
+<li id="src-C1"><b class="src cC">C1</b><div>ヴォエヴォドスキーについての<a href="https://www.quantamagazine.org/univalent-foundations-redefines-mathematics-20150519/">記事</a>。検索結果の要約で見た。本人の文章は<a href="https://www.ias.edu/ideas/2014/voevodsky-origins">ここ</a>にある（未読）</div></li>
+<li id="src-C2"><b class="src cC">C2</b><div>ケプラー予想、<a href="https://en.wikipedia.org/wiki/Kepler_conjecture">Wikipedia（英語）</a>と、<a href="https://arxiv.org/abs/2402.08032">Hales の回顧</a>。検索結果の要約で見た</div></li></ol></main>
+<footer><div class="wrap"><p>前提の地図は、ふだん意識せずに使っている判断の近道や、社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="https://sirisaacrewton-glitch.github.io/summa-mathematica/">Summa Mathematica</a>にあります。</p></div></footer>
+<div id="card" class="card" popover="auto"></div>
+<dialog id="search" aria-labelledby="search-t" closedby="any"><h1 id="search-t" class="sr">サイト内をさがす</h1>
+<form method="dialog"><input type="search" id="q" autocomplete="off" enterkeyhint="search" placeholder="例：たすうけつ、同調、3分の2" aria-label="さがす言葉" aria-controls="hits"><button aria-label="閉じる">閉じる</button></form>
+<div class="types" role="group" aria-label="種類でしぼる"></div><p id="info" role="status"></p><ol id="hits"></ol><p id="more"></p></dialog>
+<script>window.PA={"mathUrl":"https://sirisaacrewton-glitch.github.io/summa-mathematica/","cards":{"math-logic-soundness":"\u003cp class=\"k\">数学サイト・定理 5.1\u003c/p>\u003ch2>健全性定理\u003c/h2>\u003cp>導出の各段階で「未解消の仮定がすべて成り立つ構造と割り当てでは、その段階の結論も成り立つ」という性質が保たれる、ということである。仮定を解消する規則（\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmo>→\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">\\to\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.3669em;\">\u003c/span>\u003cspan class=\"mrel\">→\u003c/span>\u003c/span>\u003c/span>\u003c/span>I, RAA）では未解消の仮定の集合が小さくなるので、その分を規則自身が補っていることを確かめる。\u003c/p>\n\u003ca class=\"go\" href=\"https://sirisaacrewton-glitch.github.io/summa-mathematica/01-foundations/01-general-logic/02-first-order-logic/05-soundness.html#logic:soundness\">証明を読む\u003c/a>","math-pt-godel-first":"\u003cp class=\"k\">数学サイト・定理 17.8\u003c/p>\u003ch2>ゲーデルの第一不完全性定理\u003c/h2>\u003cp>算術の基本的な計算ができ、公理を機械的に数え上げられる理論は、正しい限り、証明も反証もできない文をもつ。「自分は証明できない」と言う文がその例で、実際に正しい。\u003c/p>\n\u003ca class=\"go\" href=\"https://sirisaacrewton-glitch.github.io/summa-mathematica/01-foundations/05-proof-theory/02-incompleteness/17-first-incompleteness.html#pt:godel-first\">証明を読む\u003c/a>","src-A1":"\u003cp class=\"k\">\u003cb class=\"src cA\">A1\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>&quot;Nineteenth Century Geometry&quot;, \u003cem>Stanford Encyclopedia of Philosophy\u003c/em>。\u003ca href=\"https://plato.stanford.edu/entries/geometry-19th/\">本文\u003c/a>\u003c/p>","src-A2":"\u003cp class=\"k\">\u003cb class=\"src cA\">A2\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>&quot;Philosophy of Mathematics&quot;, \u003cem>Stanford Encyclopedia of Philosophy\u003c/em>。\u003ca href=\"https://plato.stanford.edu/entries/philosophy-mathematics/\">本文\u003c/a>\u003c/p>","src-A3":"\u003cp class=\"k\">\u003cb class=\"src cA\">A3\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>&quot;Hilbert&#39;s Program&quot;, \u003cem>Stanford Encyclopedia of Philosophy\u003c/em>。\u003ca href=\"https://plato.stanford.edu/entries/hilbert-program/\">本文\u003c/a>\u003c/p>","src-A4":"\u003cp class=\"k\">\u003cb class=\"src cA\">A4\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>&quot;The Axiom of Choice&quot;, \u003cem>Stanford Encyclopedia of Philosophy\u003c/em>。\u003ca href=\"https://plato.stanford.edu/entries/axiom-choice/\">本文\u003c/a>\u003c/p>","src-A5":"\u003cp class=\"k\">\u003cb class=\"src cA\">A5\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>&quot;Gödel&#39;s Incompleteness Theorems&quot;, \u003cem>Stanford Encyclopedia of Philosophy\u003c/em>。\u003ca href=\"https://plato.stanford.edu/entries/goedel-incompleteness/\">本文\u003c/a>\u003c/p>","src-A6":"\u003cp class=\"k\">\u003cb class=\"src cA\">A6\u003c/b> 本文の該当箇所を読んで確かめた\u003c/p>\u003cp>N. Ashby, &quot;Relativity in the Global Positioning System&quot;, \u003cem>Living Reviews in Relativity\u003c/em> 6, 2003。\u003ca href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/\">本文\u003c/a>\u003c/p>","src-B1":"\u003cp class=\"k\">\u003cb class=\"src cB\">B1\u003c/b> 原文の引用か、論文の要旨で確かめた\u003c/p>\u003cp>T. Hales ほか, &quot;A Formal Proof of the Kepler Conjecture&quot;, \u003cem>Forum of Mathematics, Pi\u003c/em> 5, e2, 2017。\u003ca href=\"https://arxiv.org/abs/1501.02155\">要旨\u003c/a>\u003c/p>","src-B2":"\u003cp class=\"k\">\u003cb class=\"src cB\">B2\u003c/b> 原文の引用か、論文の要旨で確かめた\u003c/p>\u003cp>V. Izard ほか, &quot;Newborn infants perceive abstract numbers&quot;, \u003cem>PNAS\u003c/em> 106(25), 10382–10385, 2009。\u003ca href=\"https://doi.org/10.1073/pnas.0812142106\">DOI\u003c/a>\u003c/p>","src-B3":"\u003cp class=\"k\">\u003cb class=\"src cB\">B3\u003c/b> 原文の引用か、論文の要旨で確かめた\u003c/p>\u003cp>P. Pica ほか, &quot;Exact and approximate arithmetic in an Amazonian indigene group&quot;, \u003cem>Science\u003c/em> 306, 499–503, 2004。\u003ca href=\"https://doi.org/10.1126/science.1102085\">DOI\u003c/a>\u003c/p>","src-B4":"\u003cp class=\"k\">\u003cb class=\"src cB\">B4\u003c/b> 原文の引用か、論文の要旨で確かめた\u003c/p>\u003cp>M. Amalric, S. Dehaene, &quot;Origins of the brain networks for advanced mathematics in expert mathematicians&quot;, \u003cem>PNAS\u003c/em> 113(18), 4909–4917, 2016。\u003ca href=\"https://doi.org/10.1073/pnas.1603205113\">DOI\u003c/a>\u003c/p>","src-C1":"\u003cp class=\"k\">\u003cb class=\"src cC\">C1\u003c/b> 二次資料の要約だけを見た\u003c/p>\u003cp>ヴォエヴォドスキーについての\u003ca href=\"https://www.quantamagazine.org/univalent-foundations-redefines-mathematics-20150519/\">記事\u003c/a>。検索結果の要約で見た。本人の文章は\u003ca href=\"https://www.ias.edu/ideas/2014/voevodsky-origins\">ここ\u003c/a>にある（未読）\u003c/p>","src-C2":"\u003cp class=\"k\">\u003cb class=\"src cC\">C2\u003c/b> 二次資料の要約だけを見た\u003c/p>\u003cp>ケプラー予想、\u003ca href=\"https://en.wikipedia.org/wiki/Kepler_conjecture\">Wikipedia（英語）\u003c/a>と、\u003ca href=\"https://arxiv.org/abs/2402.08032\">Hales の回顧\u003c/a>。検索結果の要約で見た\u003c/p>"}}</script>
+<script src="../assets/search.js?v=ca624213"></script><script src="../assets/site.js?v=20b21c71"></script>
+</body></html>

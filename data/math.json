@@ -1,7 +1,8 @@
 {
   "commit": "fb2510bc",
   "macros": {
-    "\\defeq": "\\mathrel{:=}"
+    "\\defeq": "\\mathrel{:=}",
+    "\\Godel": "\\ulcorner #1 \\urcorner"
   },
   "items": {
     "econ:automation-wage-effect": {
@@ -102,6 +103,24 @@
       "url": "06-applied-mathematics/04-mathematical-economics/10-ai-economy/04-ubi.html#econ:ubi-threshold",
       "statement": "完全な自動化と賃金 のモデルで、人口を $L$（1 人 1 単位の労働）とし、政府が資本所得 $RK=AK$ の割合 $\\phi\\in(0,1]$ を受け取って全員に配るとする。1 人あたり $b>0$ のベーシックインカムを賄えることと\n$$\nA\\ge\\frac{bL}{\\phi K}\n$$\nは同値である。必要な AI の能力 $A$ は公的な取り分 $\\phi$ に反比例する。",
       "plain": "AI の能力が上がるほど資本所得 $AK$ は増え、その一部で全員の生活を支えられるようになる。必要な能力の水準は、公的な取り分を倍にすれば半分になる。"
+    },
+    "logic:soundness": {
+      "type": "定理",
+      "num": "5.1",
+      "title": "健全性定理",
+      "page": "健全性定理",
+      "url": "01-foundations/01-general-logic/02-first-order-logic/05-soundness.html#logic:soundness",
+      "statement": "任意の導出 $D$ について $\\mathrm{A}(D)\\models\\mathrm{concl}(D)$ が成り立つ。したがって、任意の論理式の集合 $\\Sigma$ と論理式 $\\varphi$ について\n$$\n\\Sigma\\vdash\\varphi\\ \\Longrightarrow\\ \\Sigma\\models\\varphi .\n$$",
+      "plain": "導出の各段階で「未解消の仮定がすべて成り立つ構造と割り当てでは、その段階の結論も成り立つ」という性質が保たれる、ということである。仮定を解消する規則（$\\to$I, RAA）では未解消の仮定の集合が小さくなるので、その分を規則自身が補っていることを確かめる。"
+    },
+    "pt:godel-first": {
+      "type": "定理",
+      "num": "17.8",
+      "title": "ゲーデルの第一不完全性定理",
+      "page": "第一不完全性定理",
+      "url": "01-foundations/05-proof-theory/02-incompleteness/17-first-incompleteness.html#pt:godel-first",
+      "statement": "$T$ は $\\mathsf{Q}$ を含む $\\mathcal{L}_{\\mathrm{ar}}$ の理論、$\\mathrm{Ax}_{T}$ は Σ 論理式、$G$ は $T$ のゲーデル文とする。\n1. $\\mathrm{Ax}_{T}$ が 公理についての条件 を満たし、$T$ が無矛盾なら、$T\\nvdash G$。\n2. $\\mathrm{Ax}_{T}$ が 公理についての条件 を満たし、$T$ が Σ 健全なら、$T\\nvdash\\neg G$。\n3. $T$ が 公理についての条件 を満たし、$T$ が ω 無矛盾なら、$\\mathrm{Bew}^{\\mathsf{s}}_{T}$ についてのゲーデル文 $G^{\\mathsf{s}}$（$\\mathsf{Q}\\vdash G^{\\mathsf{s}}\\leftrightarrow\\neg\\mathrm{Bew}^{\\mathsf{s}}_{T}(\\Godel{G^{\\mathsf{s}}})$。条件の使われ方）について、$T\\nvdash G^{\\mathsf{s}}$ かつ $T\\nvdash\\neg G^{\\mathsf{s}}$。この項では $\\mathrm{Ax}_{T}$ は使わない。\n4. $\\mathrm{Ax}_{T}$ が $T$ の公理をちょうど定め、$T$ が無矛盾なら、$\\mathcal{N}\\models G$。\n\n1〜3 は $T$ の導出可能性についてのメタ理論の主張、4 は $\\mathcal{N}$ での真偽についてのメタ理論の主張である。$G$ が真であることは $T$ の定理ではない。",
+      "plain": "算術の基本的な計算ができ、公理を機械的に数え上げられる理論は、正しい限り、証明も反証もできない文をもつ。「自分は証明できない」と言う文がその例で、実際に正しい。"
     },
     "soc:arrow-theorem": {
       "type": "定理",

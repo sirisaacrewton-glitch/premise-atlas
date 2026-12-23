@@ -4,11 +4,14 @@
   'use strict';
   // 全角半角・大文字小文字・カタカナとひらがなの違いをなくす
   const fold = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/\s+/g, ' ').trim();
+  // かなをそろえない形。本文で「デマ」が「…までまっすぐ」に当たるのを防ぐ
+  const plain = s => String(s || '').normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+  const kata = s => s.replace(/[\u3041-\u3096]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60));
   const isKana = s => /^[\u3041-\u309fー]+$/.test(s);
   let rows, words;
   function prepare(data) {
     words = data.words.map(w => w.map(fold));
-    rows = data.rows.map((e, i) => ({ e, i, h: fold(e.h), k: fold(e.k), x: fold(e.x), p: fold(e.p + ' ' + (e.in || '')) }));
+    rows = data.rows.map((e, i) => ({ e, i, h: fold(e.h), k: fold(e.k), x: fold(e.x), y: plain(e.x), p: fold(e.p + ' ' + (e.in || '')) }));
   }
   // 語 → [その語, 同じ組の言い換え…]。ひらがなは 2 文字から読みの前方一致でも引く
   function alts(t) {
@@ -22,7 +25,10 @@
   function search(q, type) {
     const terms = fold(q).split(' ').filter(Boolean);
     if (!terms.length) return { hits: [], count: {}, fuzzy: false, marks: [] };
-    const T = terms.map(alts), whole = fold(q);
+    const T = terms.map(alts), whole = fold(q), typed = plain(q).split(' ').filter(Boolean);
+    // 本文での一致：かなだけの語は、入力したとおりの形かカタカナの形だけを数える
+    const inBody = (r, t, i) => !isKana(t) ? r.x.includes(t) : r.y.includes(typed[i]) || r.y.includes(kata(t));
+    const near = r => T.flat().reduce((n, v) => n + (isKana(v) ? 0 : r.x.split(v).length - 1), 0);
     // exact: 入力した語そのもの、any: 言い換えも含む
     const exact = s => terms.every(t => s.includes(t)), any = s => T.every(a => a.some(v => s.includes(v)));
     let hits = [], fuzzy = false;
@@ -32,9 +38,9 @@
       if (r.h === whole) s = 60;                                  // 題と一致
       else if (exact(r.h)) s = 50 + 5 * whole.length / r.h.length; // 題が語を含む
       else if (any(names)) s = 40;                                 // 題の言い換え・別名
-      else if (exact(r.x)) s = 20 + Math.min(5, r.x.split(terms[0]).length - 1);
-      else if (exact(allText)) s = 12;
-      else if (any(allText)) s = 8;
+      else if (terms.every((t, i) => inBody(r, t, i))) s = 20 + Math.min(5, r.x.split(terms[0]).length - 1);
+      else if (terms.every((t, i) => (names + ' ' + r.p).includes(t) || inBody(r, t, i))) s = 12;
+      else if (T.every((a, i) => a.some(v => v === terms[i] ? (names + ' ' + r.p).includes(v) || inBody(r, v, i) : allText.includes(v)))) s = 8 + Math.min(3, near(r) / 2);
       if (s && r.e.t === 'src') s = Math.min(s, 10);              // 典拠は本文の後に出す
       if (s) hits.push({ r, s: s + ORDER[r.e.t] });
     }
