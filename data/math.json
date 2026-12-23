@@ -4,6 +4,24 @@
     "\\defeq": "\\mathrel{:=}"
   },
   "items": {
+    "econ:inflation-decomposition": {
+      "type": "命題",
+      "num": "4.2",
+      "title": "インフレ率の分解",
+      "page": "数量方程式とインフレ",
+      "url": "06-applied-mathematics/04-mathematical-economics/05-money-macro/04-quantity-inflation.html#econ:inflation-decomposition",
+      "statement": "対数で $v_{t}\\defeq\\log V_{t}$, $y_{t}\\defeq\\log Y_{t}$ とすると、\n$$\np_{t+1}-p_{t}=(m_{t+1}-m_{t})+(v_{t+1}-v_{t})-(y_{t+1}-y_{t}).\n$$\n特に $V$ が一定で $y_{t+1}-y_{t}=g$ なら、インフレ率は「貨幣の増加率 $-\\,g$」に等しい。",
+      "plain": "物価の上昇は、貨幣が増えること、貨幣がより速く回ること、財が減ること（の対数の和）に分解される。長期には流通速度と生産量の伸びが安定していると仮定すれば、インフレは貨幣の増えすぎで説明される。"
+    },
+    "econ:olg-fiat-money": {
+      "type": "定理",
+      "num": "2.3",
+      "title": "サミュエルソンの不換紙幣の均衡",
+      "page": "世代重複モデルと不換紙幣",
+      "url": "06-applied-mathematics/04-mathematical-economics/05-money-macro/02-overlapping-generations.html#econ:olg-fiat-money",
+      "statement": "サミュエルソンの世代重複モデル の経済で、$\\bar z\\defeq\\frac{\\beta e_{1}}{1+\\beta}$, $f(z)\\defeq\\dfrac{e_{2}z}{\\beta e_{1}-(1+\\beta)z}$（$0\\le z<\\bar z$）とする。\n1. 非貨幣的均衡 $q\\equiv0$ が存在する。\n2. どの均衡も、非貨幣的均衡か貨幣的均衡のどちらかである。\n3. 正の列 $(q_{t})$ が貨幣的均衡であることと、$z_{t}\\in(0,\\bar z)$ かつ $z_{t+1}=f(z_{t})$ がすべての $t$ で成り立つことは同値である。\n4. 定常な（$q_{t}$ が一定の）貨幣的均衡が存在することと $\\beta e_{1}>e_{2}$ は同値で、そのとき $z^{*}=\\dfrac{\\beta e_{1}-e_{2}}{1+\\beta}$。\n5. $\\beta e_{1}>e_{2}$ とする。$z_{1}\\in(0,z^{*})$ なら $z_{t+1}=f(z_{t})$ で定まる列は貨幣的均衡を与え、$z_{t}$ は狭義減少して $0$ に収束する（物価 $1/q_{t}$ は際限なく上がる）。$z_{1}>z^{*}$ から始まる貨幣的均衡はない。",
+      "plain": "貨幣の価値は、明日も価値があると皆が信じることだけに支えられている。皆が「価値はない」と信じれば価値は $0$ で、それも均衡である。皆が「価値は一定」と信じれば定常な貨幣的均衡になる。皆が「価値は少しずつ下がる」と信じれば、若者は貨幣を少ししか持たず、それがさらに価値を下げる、という自己実現的なインフレの経路も均衡になる。"
+    },
     "econ:polya-urn-uniform": {
       "type": "定理",
       "num": "5.3",
@@ -12,6 +30,15 @@
       "url": "06-applied-mathematics/04-mathematical-economics/10-ai-economy/05-oshi-economy.html#econ:polya-urn-uniform",
       "statement": "壺に赤玉 1 個と白玉 1 個を入れ、「無作為に 1 個取り出し、同じ色の玉を 2 個戻す」ことを $n$ 回繰り返す。赤玉の数を $R_{n}$ とすると\n1. $P(R_{n}=k)=\\frac1{n+1}$（$k=1,\\dots,n+1$）。\n2. 赤玉の割合 $X_{n}\\defeq R_{n}/(n+2)$ の分布は、$n\\to\\infty$ で $[0,1]$ 上の一様分布に収束する（分布関数が各点で収束する）。",
       "plain": "二人の同じ才能の演者 A（赤）と B（白）がいて、新しいファンは、既存のファンの誰か一人に誘われて同じ演者を推す、とする。最初の数人のファンの偶然が、その後の人気を自己強化的に増幅する。最終的な人気の分け前は、才能が同じでも、0% から 100% のどこにでも同じ確率で落ち着く。人気の差は、才能の差ではなく、歴史の偶然を反映しうる。"
+    },
+    "econ:seigniorage-laffer": {
+      "type": "命題",
+      "num": "4.5",
+      "title": "通貨発行益のラッファー曲線",
+      "page": "数量方程式とインフレ",
+      "url": "06-applied-mathematics/04-mathematical-economics/05-money-macro/04-quantity-inflation.html#econ:seigniorage-laffer",
+      "statement": "連続時間で、貨幣が率 $\\mu\\ge0$ で増え（$\\dot M/M=\\mu$）、定常状態でインフレ率も $\\mu$、実質の貨幣需要が $M/P=e^{\\gamma-\\alpha\\mu}$（$\\alpha>0$）とする。政府が貨幣の発行で得る実質の収入（**通貨発行益**）は $S(\\mu)\\defeq\\frac{\\dot M}P=\\mu e^{\\gamma-\\alpha\\mu}$ である。\n1. $S$ は $[0,\\frac1\\alpha]$ で狭義増加、$[\\frac1\\alpha,\\infty)$ で狭義減少し、最大値は $S_{\\max}=\\frac{e^{\\gamma-1}}\\alpha$。\n2. $0<S^{*}<S_{\\max}$ なら、$S(\\mu)=S^{*}$ をみたす $\\mu$ はちょうど二つ（$\\frac1\\alpha$ の両側に一つずつ）、$S^{*}>S_{\\max}$ ならない。",
+      "plain": "貨幣を刷ることは、貨幣を持っている人への税（インフレ税）である。税率（インフレ率）を上げると、人々は貨幣を持たなくなるので、課税の対象（実質の貨幣残高）が縮む。収入には上限があり、それを超える財政赤字を貨幣の発行で賄おうとすると、定常な物価の経路が存在せず、インフレは加速し続ける。"
     },
     "soc:arrow-theorem": {
       "type": "定理",
