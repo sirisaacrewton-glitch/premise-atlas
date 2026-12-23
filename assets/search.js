@@ -37,7 +37,8 @@
       let s = 0;
       if (r.h === whole) s = 60;                                  // 題と一致
       else if (exact(r.h)) s = 50 + 5 * whole.length / r.h.length; // 題が語を含む
-      else if (any(names)) s = 40;                                 // 題の言い換え・別名
+      else if (any(r.h)) s = 42;                                   // 題の言い換え
+      else if (any(names)) s = 40;                                 // 別名
       else if (terms.every((t, i) => inBody(r, t, i))) s = 20 + Math.min(5, r.x.split(terms[0]).length - 1);
       else if (terms.every((t, i) => (names + ' ' + r.p).includes(t) || inBody(r, t, i))) s = 12;
       else if (T.every((a, i) => a.some(v => v === terms[i] ? (names + ' ' + r.p).includes(v) || inBody(r, v, i) : allText.includes(v)))) s = 8 + Math.min(3, near(r) / 2);

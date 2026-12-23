@@ -1,10 +1,20 @@
 {
   "commit": "fb2510bc",
   "macros": {
+    "\\ran": "\\operatorname{ran}",
     "\\defeq": "\\mathrel{:=}",
     "\\Godel": "\\ulcorner #1 \\urcorner"
   },
   "items": {
+    "comp:halting-problem": {
+      "type": "定理",
+      "num": "8.9",
+      "title": "停止問題の決定不能性",
+      "page": "決定可能性と停止問題",
+      "url": "01-foundations/03-computation/02-computability/08-decidability.html#comp:halting-problem",
+      "statement": "$\\mathit{HALT}_{\\mathsf{TM}}\\defeq\\{\\langle M,w\\rangle:M\\text{ は TM で }M\\text{ は }w\\text{ の上で停止する}\\}$ は決定可能でない。",
+      "plain": "プログラムが止まるかどうかを、どんな入力についても正しく判定する一般的な方法はない。"
+    },
     "econ:automation-wage-effect": {
       "type": "定理",
       "num": "1.3",
