@@ -19,6 +19,6 @@
 - [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
 - [お金の価値は、どこから壊れるか](systems/02-value-of-money.md)（下書き）
 
-これから書く題材は [TOPICS.md](TOPICS.md)。
+これから書く題材と、その論点の骨組みは [TOPICS.md](TOPICS.md)。
 
 書き方の決まりは [GUIDE.md](GUIDE.md)。
