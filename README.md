@@ -18,6 +18,9 @@
 - [選挙民主制は、どこから壊れるか](systems/01-electoral-democracy.md)（下書き）
 - [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
 - [お金の価値は、どこから壊れるか](systems/02-value-of-money.md)（下書き）
+- [資本主義は、どこから壊れるか](systems/03-capitalism.md)（下書き）
+- [独裁は、どこから壊れるか](systems/04-dictatorship.md)（下書き）
+- [社会主義経済は、どこから壊れるか](systems/05-socialism.md)（下書き）
 
 これから書く題材と、その論点の骨組みは [TOPICS.md](TOPICS.md)。
 

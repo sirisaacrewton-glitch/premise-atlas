@@ -12,8 +12,8 @@ const page = (lines, slab, names) => `<!DOCTYPE html><html lang="ja"><meta chars
   const one = async (name, lines, m) => {
     const t = await b.newPage({ viewport: { width: 1200, height: 630 } });
     await t.setContent(page(lines, m.short, m.grounds.map(g => g.name)), { waitUntil: 'networkidle' });
+    if (!await t.evaluate(async () => (await document.fonts.load('40px "Dela Gothic One"', document.body.innerText)).length)) throw new Error('フォントを読み込めない');
     await t.evaluate(() => document.fonts.ready);
-    if (!await t.evaluate(() => document.fonts.check('40px "Dela Gothic One"', '多'))) throw new Error('フォントを読み込めない');
     await t.screenshot({ path: path.join(dir, name + '.png') });
     console.log(name + '.png');
   };

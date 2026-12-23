@@ -12,7 +12,6 @@
   "planned": [
     { "kind": "beliefs", "title": "数学は、なぜ正しいのか" },
     { "kind": "beliefs", "title": "人権は、誰から誰を守るのか" },
-    { "kind": "systems", "title": "資本主義は、どこから壊れるか" },
     { "kind": "mechanisms", "title": "言葉の意味は、どこにあるのか" }
   ],
   "confidence": {
