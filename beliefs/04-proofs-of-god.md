@@ -5,7 +5,7 @@
   "short": "神がいると証明できる",
   "hook": "「それより大きなものを考えられないもの」を考えてほしい。考えただけで、それは実在すると証明できる。そう論じた人がいた。どこかがおかしい。では、どこが？",
   "share": ["考えるだけで、", "神がいると", "証明できるか？"],
-  "notice": "下書き（2026-12-23）。典拠 12 件のうち 7 件は、本文の該当箇所を読んで確かめました。まだの 5 件には印をつけています。このページは、信仰の正しさを判定するものではありません。",
+  "notice": "下書き（2026-12-23）。典拠 12 件のうち 8 件は、本文の該当箇所を読んで確かめました。まだの 4 件には印をつけています。このページは、信仰の正しさを判定するものではありません。",
   "keywords": ["神", "神の存在証明", "存在論的証明", "宇宙論的証明", "目的論的証明", "アンセルムス", "トマス・アクィナス", "カント", "ヒューム", "ゲーデル", "進化", "宗教"],
   "nav": { "point": "要点", "what": "証明とは", "history": "経緯", "concept": "柱 1 概念", "cause": "柱 2 原因", "design": "柱 3 設計", "against": "いない証明", "strong": "なぜ残るか", "human": "人間の側", "break": "間違える順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」からの道がふさがった。神がいないと示されたわけではない。道が一つ減った。", "証明の道は、三つともふさがった。残ったのは「わからない」であって、「いない」ではない。"],
@@ -181,7 +181,7 @@
 
 **ここから言えること、言えないこと。** 「だから神は、脳の作り出した幻だ」とは**言えない**。人は、足し算も脳で考える。信じる仕組みがわかっても、信じている中身が間違いだとはわからない。逆に、「誰もが自然に感じるのだから、神はいる」とも言えない。自然に感じることは、よく間違う。
 
-**よく似た話には、気をつける。** 2012 年、「分析的に考えさせると、神を信じなくなる」という実験が有名になった [B4]。だが、そのうちの一つを大きな人数でやり直すと、**効果はほとんど見られなかった** [B5]。信じない人は「やはり」と思い、広めたくなる。**自分に都合のよい研究ほど、やり直しを待つ**のがよい。
+**よく似た話には、気をつける。** 2012 年、「分析的に考えさせると、神を信じなくなる」という実験が有名になった [B4]。だが、そのうちの一つを大きな人数でやり直すと、**効果はほとんど見られなかった** [A8]。信じない人は「やはり」と思い、広めたくなる。**自分に都合のよい研究ほど、やり直しを待つ**のがよい。
 
 ## 間違える順番 {#break}
 
@@ -221,7 +221,7 @@
 
 ## 典拠
 
-確認日はすべて 2026-12-23。心理の論文の要旨は PubMed で確かめた（B5 を除く）。
+確認日はすべて 2026-12-23。心理の論文の要旨は PubMed で確かめた。
 
 - [A1] "Ontological Arguments", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/ontological-arguments/)
 - [A2] "Cosmological Argument", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/cosmological-argument/)
@@ -230,8 +230,8 @@
 - [A5] I. カント『純粋理性批判』、神の存在論的証明の節（J. M. D. Meiklejohn 訳。訳文では「ドル」）。[本文](https://www.gutenberg.org/ebooks/4280)
 - [A6] C. ダーウィン『種の起源』第 6 章。[本文](https://www.gutenberg.org/ebooks/1228)
 - [A7] "Natural Theology and Natural Religion", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/natural-theology/)
+- [A8] C. Sanchez ほか, "Direct replication of Gervais & Norenzayan (2012)", *PLOS ONE* 12(2), e0172636, 2017。[本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5325262/)。本文で確かめた
 - [B1] C. Benzmüller, B. Woltzenlogel Paleo, "The Inconsistency in Gödel's Ontological Argument", IJCAI 2016, 936–941。[要旨](https://ijcai.org/proceedings/2016/137)
 - [B2] D. Kelemen, "Are children 'intuitive theists'?", *Psychological Science* 15(5), 295–301, 2004。[DOI](https://doi.org/10.1111/j.0956-7976.2004.00672.x)
 - [B3] D. Kelemen, J. Rottman, R. Seston, "Professional physical scientists display tenacious teleological tendencies", *J. Exp. Psychol. Gen.* 142(4), 1074–1083, 2013。[DOI](https://doi.org/10.1037/a0030399)
 - [B4] W. M. Gervais, A. Norenzayan, "Analytic thinking promotes religious disbelief", *Science* 336, 493–496, 2012。[DOI](https://doi.org/10.1126/science.1215647)
-- [B5] C. Sanchez ほか, "Direct replication of Gervais & Norenzayan (2012)", *PLOS ONE* 12(2), e0172636, 2017。[本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5325262/)。検索結果に出た要旨を読んだ

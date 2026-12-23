@@ -5,7 +5,7 @@
   "short": "話せるなら意味がわかる",
   "hook": "辞書で「右」を引くと、別の言葉が出てくる。その言葉を引くと、また別の言葉が出てくる。最後まで引き続けたら、どこに着くのだろう。",
   "share": ["AI は「痛い」の", "意味を", "知っているか？"],
-  "notice": "下書き（2026-12-23）。典拠 14 件のうち 5 件は、本文の該当箇所を読んで確かめました。まだの 9 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 14 件のうち 8 件は、本文の該当箇所を読んで確かめました。まだの 6 件には印をつけています。",
   "keywords": ["言葉", "意味", "言語", "辞書", "AI", "ChatGPT", "言語モデル", "LLM", "理解", "中国語の部屋", "痛み"],
   "nav": { "point": "要点", "what": "意味とは", "history": "経緯", "web": "柱 1 用法", "ground": "柱 2 接地", "fix": "柱 3 訂正", "ai": "AI の場合", "strong": "なぜ通じるか", "human": "人間の側", "break": "ずれる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。会話は続いている。同じ話をしているかは、わからない。", "音は聞こえる。文字も読める。でも、それだけである。"],
@@ -94,7 +94,7 @@
 底が自分の感覚なら、生まれつき目の見えない人は、「見る」に関わる言葉の意味を知らないはずである。ところが、実験の結果は違った。
 
 - 生まれつき目の見えない大人は、動作を表す言葉の似かたを、**見える人と同じように**判断した。脳の関わる場所も、同じだった [B2]。
-- 目の見えない大人も子どもも、「見る」を、見える人について使うときの意味を**正しく**身につける [B3]。
+- 目の見えない大人も子どもも、「見る」を、見える人について使うときの意味を**正しく**身につける [A6]。
 
 つまり、**自分で感じたことのないものの意味も、かなりの部分は言葉と人づきあいから学べる**。底は、すべての言葉に、一人ずつ要るわけではない。
 
@@ -130,10 +130,10 @@
 
 | 立場 | 言い分 |
 |---|---|
-| 接地していない | 形だけで学んだ仕組みは、原理的に意味を学べない。海底ケーブルを盗み聞きするタコは、会話をまねできても、クマに襲われた人を助けられない [B4] |
-| 間接に接地している | 学んだ文章は、世界に触れた人間が書いたものである。言葉が物を指すかは、その言葉の**歴史**で決まる。だから AI の出す言葉も、物を指しうる [B5] |
+| 接地していない | 形だけで学んだ仕組みは、原理的に意味を学べない。海底ケーブルを盗み聞きするタコは、会話をまねできても、クマに襲われた人を助けられない [B3] |
+| 間接に接地している | 学んだ文章は、世界に触れた人間が書いたものである。言葉が物を指すかは、その言葉の**歴史**で決まる。だから AI の出す言葉も、物を指しうる [B4] |
 
-証拠も、一方だけを支えてはいない。大きな言語モデルに、色や音の似ている度合いを**文字だけで**聞くと、人間の答えとよく合った。色が輪に並ぶことまで再現された [B6]。目がなくても、言葉の中に、世界の形がかなり写っているのである。同じ研究は、画像も学んだモデルが、見ることに関してとくに良くなるとは限らなかった、とも報告している。
+証拠も、一方だけを支えてはいない。大きな言語モデルに、色や音の似ている度合いを**文字だけで**聞くと、人間の答えとよく合った。色が輪に並ぶことまで再現された [A7]。言葉の中に、世界の形がかなり写っているらしい。ただし、**輪が示されたのは、画像も学んだモデル**だった。著者たちは、色以外の成績も同じように上がっているので、効いたのは画像より文章の学習だろうと見ている。文字だけのモデルでも、色の似かたは人間の答えとかなり合った [A7]。
 
 もちろん、「赤と桃色は近い」と答えられることは、**赤が見えている**ことではない。
 
@@ -164,11 +164,11 @@
 
 > 「蹴る」という字を、じっと見てください。足が、少しだけむずむずしませんか。
 
-**脳は、体の場所を使って言葉を読む。** 「なめる」「つまむ」「蹴る」にあたる言葉を黙って読むと、舌、指、足を**実際に動かすときの場所**やその近くが、それぞれ活動した。論文は、脳に一つの「意味センター」があるという考えを否定する証拠だとしている [B7]。
+**脳は、体の場所を使って言葉を読む。** 「なめる」「つまむ」「蹴る」にあたる言葉を黙って読むと、舌、指、足を**実際に動かすときの場所**やその近くが、それぞれ活動した。論文は、脳に一つの「意味センター」があるという考えを否定する証拠だとしている [B5]。
 
 ただし、活動することと、**それが意味に必要である**ことは違う。柱 2 で見た、目の見えない人の結果は、体の経験がなくても意味が育つことを示していた。二つの結果は矛盾しない。**体は、意味への道の一つであり、唯一の道ではない。**
 
-**動物の声は、言葉か。** サバンナモンキーは、ヒョウ、ワシ、ヘビで違う警戒の声を出す。録音を聞かせると、ヒョウの声では木に登り、ワシの声では空を見上げた [B8]。長く、「動物の言葉」の代表とされてきた。だが後の分析では、争いの場面でも似た声が出ていて、**人間の単語とはあまり似ていない**とされた。聞く側が、場面と合わせて読み取っているのである [B9]。意味の一部は、いつも聞く側が作っている。
+**動物の声は、言葉か。** サバンナモンキーは、ヒョウ、ワシ、ヘビで違う警戒の声を出す。録音を聞かせると、ヒョウの声では木に登り、ワシの声では空を見上げた [B6]。長く、「動物の言葉」の代表とされてきた。だが後の分析では、争いの場面でも似た声が出ていて、**人間の単語とはあまり似ていない**とされた。聞く側が、場面と合わせて読み取っているのである [A8]。意味の一部は、いつも聞く側が作っている。
 
 ## 意味がずれる順番 {#break}
 
@@ -215,12 +215,12 @@
 - [A3] "Meaning Holism", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/meaning-holism/)
 - [A4] "The Chinese Room Argument", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/chinese-room/)
 - [A5] "Word Meaning", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/word-meaning/)
+- [A6] G. V. Elli, M. Bedny, B. Landau, "How does a blind person see? Developmental change in applying visual verbs to agents with disabilities", *Cognition* 212, 104683, 2021。[DOI](https://doi.org/10.1016/j.cognition.2021.104683)。本文で確かめた
+- [A7] R. Marjieh ほか, "Large language models predict human sensory judgments across six modalities", *Scientific Reports* 14, 21445, 2024。[DOI](https://doi.org/10.1038/s41598-024-72071-1)。本文で確かめた
+- [A8] T. Price ほか, "Vervets revisited: A quantitative analysis of alarm call structure and context specificity", *Scientific Reports* 5, 13220, 2015。[DOI](https://doi.org/10.1038/srep13220)。本文で確かめた
 - [B1] P. Vincent-Lamarre ほか, "The Latent Structure of Dictionaries", *Topics in Cognitive Science*, 2016。[要旨](https://arxiv.org/abs/1411.0129)
 - [B2] M. Bedny ほか, "Typical neural representations of action verbs develop without vision", *Cerebral Cortex* 22(2), 286–293, 2012。[DOI](https://doi.org/10.1093/cercor/bhr081)
-- [B3] G. V. Elli, M. Bedny, B. Landau, "How does a blind person see? Developmental change in applying visual verbs to agents with disabilities", *Cognition* 212, 104683, 2021。[DOI](https://doi.org/10.1016/j.cognition.2021.104683)。引いたのは、要旨がまとめている先行研究の結果である
-- [B4] E. M. Bender, A. Koller, "Climbing towards NLU", ACL 2020。[PDF](https://aclanthology.org/2020.acl-main.463.pdf)。検索結果に出た引用を読んだ。クマの話は、[著者のスライド](https://faculty.washington.edu/ebender/papers/Bender-Koller-2020-slides.pdf)などの要約で見た
-- [B5] M. Mandelkern, T. Linzen, "Do Language Models' Words Refer?", *Computational Linguistics* 50(3), 2024。[要旨](https://arxiv.org/abs/2308.05576)
-- [B6] R. Marjieh ほか, "Large language models predict human sensory judgments across six modalities", *Scientific Reports* 14, 21445, 2024。[DOI](https://doi.org/10.1038/s41598-024-72071-1)
-- [B7] O. Hauk, I. Johnsrude, F. Pulvermüller, "Somatotopic representation of action words in human motor and premotor cortex", *Neuron* 41(2), 301–307, 2004。[DOI](https://doi.org/10.1016/s0896-6273(03)00838-9)
-- [B8] R. M. Seyfarth, D. L. Cheney, P. Marler, "Monkey responses to three different alarm calls: evidence of predator classification and semantic communication", *Science* 210, 801–803, 1980。[DOI](https://doi.org/10.1126/science.7433999)
-- [B9] T. Price ほか, "Vervets revisited: A quantitative analysis of alarm call structure and context specificity", *Scientific Reports* 5, 13220, 2015。[DOI](https://doi.org/10.1038/srep13220)
+- [B3] E. M. Bender, A. Koller, "Climbing towards NLU", ACL 2020。[PDF](https://aclanthology.org/2020.acl-main.463.pdf)。検索結果に出た引用を読んだ。クマの話は、[著者のスライド](https://faculty.washington.edu/ebender/papers/Bender-Koller-2020-slides.pdf)などの要約で見た
+- [B4] M. Mandelkern, T. Linzen, "Do Language Models' Words Refer?", *Computational Linguistics* 50(3), 2024。[要旨](https://arxiv.org/abs/2308.05576)
+- [B5] O. Hauk, I. Johnsrude, F. Pulvermüller, "Somatotopic representation of action words in human motor and premotor cortex", *Neuron* 41(2), 301–307, 2004。[DOI](https://doi.org/10.1016/s0896-6273(03)00838-9)
+- [B6] R. M. Seyfarth, D. L. Cheney, P. Marler, "Monkey responses to three different alarm calls: evidence of predator classification and semantic communication", *Science* 210, 801–803, 1980。[DOI](https://doi.org/10.1126/science.7433999)

@@ -5,7 +5,7 @@
   "short": "お金には価値がある",
   "hook": "1 万円札は、燃やしても少し温かいだけの紙である。それでも昼ごはんが買える。その力は、紙の外にある。",
   "share": ["1 万円札は、", "なぜ", "1 万円？"],
-  "notice": "下書き（2026-12-23）。典拠 18 件のうち 11 件は、本文の該当箇所を読んで確かめました。まだの 7 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 19 件のうち 12 件は、本文の該当箇所を読んで確かめました。まだの 7 件には印をつけています。",
   "keywords": ["お金", "貨幣", "通貨", "インフレ", "ハイパーインフレ", "紙幣", "円", "ビットコイン"],
   "nav": { "point": "要点", "what": "お金とは", "history": "経緯", "accept": "柱 1 受取", "limit": "柱 2 節度", "goods": "柱 3 品物", "strong": "なぜ丈夫か", "human": "人間の側", "break": "壊れる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。お札の数字は同じでも、買えるものは減っていく。", "お札は手元に残っている。でも、受け取ってくれる人がもういない。"],
@@ -40,7 +40,7 @@
 
 > 肉屋は肉が余っています。パン屋はパンが余っています。でも肉屋は、今日はもうパンを持っています。どうすれば、取引ができるでしょう。
 
-**アリストテレス：お金は、決めごとである。** 紀元前 4 世紀、アリストテレスは、お金がギリシア語で「ノミスマ」と呼ばれるのは、自然でなく**決めごと（ノモス）**によるからだと書いた。だから「その価値を変えることも、まったく役に立たなくすることも、**私たちしだい**である」[A2]。お金の価値が約束だという考えは、少しも新しくない。
+**アリストテレス：お金は、決めごとである。** 紀元前 4 世紀、アリストテレスは、お金がギリシア語で「ノミスマ」と呼ばれるのは、自然でなく、**決めごと**（ノモス）によるからだと書いた。だから「その価値を変えることも、まったく役に立たなくすることも、**私たちしだい**である」[A2]。お金の価値が約束だという考えは、少しも新しくない。
 
 **スミス：不便が、お金を生んだ。** 1776 年、アダム・スミスは、上の肉屋の例を使って、賢い人は誰もが断らない品物をいつも手元に置くようになると説明した。塩、貝殻、干したタラ、タバコ、釘が使われた例も挙げている [A3]。
 
@@ -176,7 +176,7 @@ $$
 
 ここからは、逆のことも言える。お金は信頼を**不要にする**のではない。「この人」への信頼を、「みんなが受け取る」という信頼に**置き換えている**。
 
-**進化：交換は、当たり前ではない。** チンパンジーは、価値の低い食べ物を渡して、より好きな食べ物を受け取ることができる。しかし、得が小さいときは手放さなかった。研究者は、所有の決まりがないことや、渡しても返ってこない危険が大きいことを、理由の候補に挙げている [B6]。お金が動くには、賢さだけでなく、**裏切られないための決まり**が要るらしい。
+**進化：交換は、当たり前ではない。** チンパンジーは、価値の低い食べ物を渡して、より好きな食べ物を受け取ることができる。しかし、得が小さいときは手放さなかった。研究者は、所有の決まりがないことや、渡しても返ってこない危険が大きいことを、理由の候補に挙げている [A12]。お金が動くには、賢さだけでなく、**裏切られないための決まり**が要るらしい。
 
 ## 壊れる順番 {#break}
 
@@ -235,11 +235,11 @@ $$
 - [A9] S. H. Hanke, N. Krus, "World Hyperinflations" の一覧表、2012。[PDF](https://www.bcci.bg/resources/files/hanke-krus-hyperinflation-table.pdf)
 - [A10] 関野満夫「敗戦後日本の巨額の戦時国債はどのように処理されたのか」財務総合政策研究所、2022。[PDF](https://www.mof.go.jp/pri/research/seminar/fy2022/lm20220519.pdf)
 - [A11] 財務総研スタッフ・レポート No.23-SR-01、2023。[PDF](https://www.mof.go.jp/pri/publication/research_paper_staff_report/staff25.pdf)。12 倍に届かないことは、図表 1（1945 年 9 月＝100）の目盛りから読んだ
+- [A12] S. F. Brosnan ほか, "Chimpanzee autarky", *PLOS ONE* 3(1), e1518, 2008。[DOI](https://doi.org/10.1371/journal.pone.0001518)。本文で確かめた
 - [B1] 中世日本の渡来銭についての研究。川戸貴史の[博士論文の要旨](https://www.econ.hit-u.ac.jp/jpn/download/research/research-graduate_student/phd/2007/2007kawato.pdf)など、検索結果に出た引用を読んだ
 - [B2] 日本銀行「教えて！にちぎん」。[本文](https://www.boj.or.jp/about/education/oshiete/money/c02.htm)。検索結果に出た引用を読んだ
 - [B3] T. J. Sargent, "The Ends of Four Big Inflations", 1982。[要旨](https://www.nber.org/books-and-chapters/inflation-causes-and-effects/ends-four-big-inflations)
 - [B4] B. Weber ほか, "The medial prefrontal cortex exhibits money illusion", *PNAS* 106(13), 5025–5028, 2009。[DOI](https://doi.org/10.1073/pnas.0901490106)
 - [B5] G. Camera, M. Casari, M. Bigoni, "Money and trust among strangers", *PNAS* 110(37), 14889–14893, 2013。[DOI](https://doi.org/10.1073/pnas.1301888110)
-- [B6] S. F. Brosnan ほか, "Chimpanzee autarky", *PLOS ONE* 3(1), e1518, 2008。[DOI](https://doi.org/10.1371/journal.pone.0001518)
 - [C1] F. Alvarez, D. Argente, D. Van Patten の研究の[紹介](https://www.nber.org/digest/202207/el-salvadors-experiment-bitcoin-legal-tender)。検索結果の要約で見た
 - [C2] ジンバブエ・ドル、[Wikipedia（英語）](https://en.wikipedia.org/wiki/Zimbabwean_dollar_(1980%E2%80%932009))。検索結果の要約で見た

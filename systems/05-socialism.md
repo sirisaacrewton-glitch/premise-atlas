@@ -5,7 +5,7 @@
   "short": "計画すれば無駄がない",
   "hook": "必要な物を数え、必要なだけ作り、必要な人に配る。これほど筋の通った話はない。難しいのは、最初の「数える」である。",
   "share": ["来月、日本に", "靴は何足", "必要ですか？"],
-  "notice": "下書き（2026-12-23）。典拠 14 件のうち 3 件は、本文の該当箇所を読んで確かめました。まだの 11 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 14 件のうち 4 件は、本文の該当箇所を読んで確かめました。まだの 10 件には印をつけています。",
   "keywords": ["社会主義", "共産主義", "計画経済", "ソ連", "マルクス", "ハイエク", "平等", "国有", "ノルマ"],
   "nav": { "point": "要点", "what": "社会主義とは", "history": "経緯", "know": "柱 1 情報", "honest": "柱 2 正直", "stop": "柱 3 停止", "strong": "なぜ丈夫か", "human": "人間の側", "break": "壊れる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。計画は達成された。書類の上では。", "工場は今日も動いている。何のために作っているのか、誰も言えない。"],
@@ -144,7 +144,7 @@
 
 **人は、条件つきで協力する。** お金を出し合う実験では、さぼる人を罰することができると、協力が栄えた。罰することができないと、**協力は崩れた**。罰する人は、自分が損をしても罰した [B6]。「人間は利己的だから、社会主義は無理」は、単純すぎる。人は協力する。ただし、**さぼる人が見えて、止められるとき**にである。1 億人の計画では、隣のさぼりは見えにくい。
 
-**ごほうびなら、何でもよいのか。** お金で成果に報いると、もともと楽しくてしていたことへの**やる気が下がる**ことがある。脳の報酬に関わる場所の活動も、それに合わせて下がっていた [B7]。市場の側の「お金さえ払えば人は動く」も、完全ではない。
+**ごほうびなら、何でもよいのか。** お金で成果に報いると、もともと楽しくてしていたことへの**やる気が下がる**ことがある。脳の報酬に関わる場所の活動も、それに合わせて下がっていた [A4]。市場の側の「お金さえ払えば人は動く」も、完全ではない。
 
 **小さければ、できる。** 森や漁場を、国でも市場でもなく、使う人たち自身が守ってきた例は多い。経済学者オストロムは、長く続く例に共通する**八つの原則**をまとめた。91 件の研究を見直した論文は、おおむね支持されるとしている [C4]。みんなの物は、必ず荒れるわけではない。効くのは、**大きさと決まり**である。
 
@@ -192,13 +192,13 @@
 - [A1] "Socialism", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/socialism/)
 - [A2] K. マルクス、F. エンゲルス『共産党宣言』第 2 章（英訳）。[本文](https://www.gutenberg.org/ebooks/61)
 - [A3] "Friedrich Hayek", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/friedrich-hayek/)
+- [A4] K. Murayama ほか, "Neural basis of the undermining effect of monetary reward on intrinsic motivation", *PNAS* 107(49), 20911–20916, 2010。[DOI](https://doi.org/10.1073/pnas.1013305107)。本文で確かめた
 - [B1] R. C. Allen, *Farm to Factory*, 2003。[出版社の紹介](https://press.princeton.edu/books/paperback/9780691144313/farm-to-factory)
 - [B2] R. C. Allen, "The Rise and Decline of the Soviet Economy"。[PDF](https://content.csbs.utah.edu/~mli/economics%207004/allen-103.pdf)。検索結果に出た引用を読んだ
 - [B3] M. Harrison, "Forging Success: Soviet Managers and Accounting Fraud, 1943 to 1962", *Journal of Comparative Economics* 39(1), 43–64, 2011。[要旨](https://econpapers.repec.org/RePEc:eee:jcecon:v:39:y:2011:i:1:p:43-64)
 - [B4] X. Meng, N. Qian, P. Yared, "The Institutional Causes of China's Great Famine, 1959–1961"。[要旨](https://www.nber.org/papers/w16361)
 - [B5] A. Alesina, N. Fuchs-Schündeln, "Good Bye Lenin (or Not?)", *American Economic Review* 97(4), 1507–1528, 2007。[要旨](https://www.nber.org/papers/w11700)
 - [B6] E. Fehr, S. Gächter, "Altruistic punishment in humans", *Nature* 415, 137–140, 2002。[DOI](https://doi.org/10.1038/415137a)
-- [B7] K. Murayama ほか, "Neural basis of the undermining effect of monetary reward on intrinsic motivation", *PNAS* 107(49), 20911–20916, 2010。[DOI](https://doi.org/10.1073/pnas.1013305107)
 - [C1] J. コルナイの「ソフトな予算制約」。[Kornai, Maskin, Roland の総説](https://eml.berkeley.edu/~groland/pubs/understanding.pdf)などの、検索結果の要約で見た
 - [C2] A. バイトの 1991 年の批判。[書誌](https://econpapers.repec.org/RePEc:kap:ecopln:v:24:y:1991:i:1:p:1-12)。検索結果の要約で見た
 - [C3] V. ポポフの批判。[本文](https://carleton.ca/vpopov/soft-budget-constraintsipssept-15)。検索結果の要約で見た
