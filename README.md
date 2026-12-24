@@ -21,6 +21,8 @@
 - [科学と宗教は、対立するのか](beliefs/05-science-and-religion.md)（下書き）
 - [「知っている」は、どこまで確かか](beliefs/06-knowing.md)（下書き）
 - [努力すれば、報われるのか](beliefs/07-effort.md)（下書き）
+- [経験は、多いほうがいいのか](beliefs/08-experience.md)（下書き）
+- [完璧主義は、よいことか](beliefs/09-perfectionism.md)（下書き）
 - [選挙民主制は、どこから壊れるか](systems/01-electoral-democracy.md)（下書き）
 - [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
 - [言葉の意味は、どこにあるのか](mechanisms/02-word-meaning.md)（下書き）

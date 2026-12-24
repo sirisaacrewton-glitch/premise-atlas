@@ -12,10 +12,10 @@
   },
   "themes": [
     { "id": "politics", "name": "政治と法", "pages": ["beliefs/01-majority-rule", "systems/01-electoral-democracy", "systems/04-dictatorship", "systems/06-law", "systems/07-punishment", "beliefs/02-human-rights"] },
-    { "id": "money", "name": "お金と仕事", "pages": ["systems/02-value-of-money", "systems/03-capitalism", "systems/05-socialism", "beliefs/07-effort"] },
+    { "id": "money", "name": "お金と経済", "pages": ["systems/02-value-of-money", "systems/03-capitalism", "systems/05-socialism"] },
     { "id": "knowing", "name": "知ること・考えること", "pages": ["beliefs/06-knowing", "beliefs/03-mathematics", "mechanisms/06-numbers", "mechanisms/02-word-meaning", "mechanisms/03-thinking-as-calculation", "mechanisms/05-abstraction"] },
     { "id": "religion", "name": "宗教と神", "pages": ["beliefs/04-proofs-of-god", "beliefs/05-science-and-religion", "mechanisms/04-why-teachings-split"] },
-    { "id": "people", "name": "人と集団", "pages": ["mechanisms/01-following-others"] }
+    { "id": "people", "name": "生き方と、人の目", "pages": ["beliefs/07-effort", "beliefs/08-experience", "beliefs/09-perfectionism", "mechanisms/01-following-others"] }
   ],
   "planned": [],
   "confidence": {
