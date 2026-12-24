@@ -5,7 +5,7 @@
   "short": "多数決だから正しい",
   "hook": "「正しい」には、3 つの違う意味が隠れている。1 つが崩れても、別の意味にすり替わるから気づきにくい。",
   "share": ["みんなが同じ", "情報源を見ていたら、", "多数決は正しい？"],
-  "notice": "下書き（2026-12-22）。典拠のほとんどは、本文の該当箇所を読んで確かめました。まだの 5 件には印をつけています。",
+  "notice": "下書き（2026-12-22）。典拠のほとんどは、本文の該当箇所を読んで確かめました。まだの 4 件には印をつけています。",
   "keywords": ["多数決", "民主主義", "投票", "少数派"],
   "nav": { "point": "要点", "claim": "主張", "history": "経緯", "truth": "柱 1 正解", "fair": "柱 2 公平", "order": "柱 3 従う理由", "human": "人間の側", "verdict": "判定", "weak": "この分析の弱点" },
   "grounds": [
@@ -76,7 +76,9 @@
 
 ### 日本：「多分の儀」 {#japan}
 
-**武士の約束。** 1377 年、南九州の武士たちが結んだ一揆の契約状には、仲間どうしで領地の争いなどが起きたら、皆で相談し、「**多分の儀**」（多数の意見）により、道理に従って扱うとある。従わない者は仲間から外すとし、神仏に誓っている [A22]。1341 年に武家の摂津氏が残した文書にも、5 人の家臣のうち 1 人が反対しても、4 人が同意すればそれに従うという決まりがある [A22]。多数の意見は、**道理や神仏への誓いとともに**使われていた。寺院の集会でも「多分の法」という多数決が行われたと説明されている [C1]。
+**武士の約束。** 1377 年、南九州の武士たちが結んだ一揆の契約状には、仲間どうしで領地の争いなどが起きたら、皆で相談し、「**多分の儀**」（多数の意見）により、道理に従って扱うとある。従わない者は仲間から外すとし、神仏に誓っている [A22]。1341 年に武家の摂津氏が残した文書にも、5 人の家臣のうち 1 人が反対しても、4 人が同意すればそれに従うという決まりがある [A22]。多数の意見は、**道理や神仏への誓いとともに**使われていた。寺院の集会でも、多数決が行われた。
+
+**なぜ、寺で数えるようになったのか。** 歴史学者の清田義英の説は、こうである。貴族の子が寺に入って幅をきかせ、「立派な人だから従う」という統制が効かなくなった。そこで、数で決める方法が出てきた。ただし、求められたのは「**多数で、しかも道理に合う**」ことで、使われたのは荘園の管理や役割の分担に**限られていた** [A26]。
 
 **明治の切り替え。** 歴史学者の伊故海貴則は、近世の社会は全会一致に導くことをめざして話し合い、明治になって、**法律で定めた多数決で決める**ことを原則とする社会へ変わったと論じている [B4]。そうだとすれば、今の多数決を中世からの一続きの伝統と見ることはできない。
 
@@ -277,8 +279,8 @@ $$
 - [A23] D. Tomic, "The Conditionality of Citizens' Commitment to Minority-Rights Protection", バルセロナ自治大学の学位論文、2026、研究 1。[PDF](https://ddd.uab.cat/pub/tesis/2026/hdl_10803_698555/dt1de1.pdf)
 - [A24] A. Bor, H. Mazepus, S. E. Bokemper, P. DeScioli, "When Should the Majority Rule?", *Journal of Experimental Political Science* 8(1), 41–50, 2021。[著者版の PDF](https://alexanderbor.github.io/assets/pdf/bor_etal_madison_web.pdf)
 - [A25] C. Wratil, J. Wäckerle, "Majority representation and legitimacy", *European Journal of Political Research*。[本文](https://www.cambridge.org/core/product/5FC4471E2F3CFA944BAE0CFD7585D402/core-reader)
+- [A26] 清田義英の論文「中世寺院集会における議決方法」などの書評、『法制史研究』20、208–、1970。もとの論文は未読。[本文](https://www.jstage.jst.go.jp/article/jalha1951/1970/20/1970_20_208/_pdf)
 - [B1] R. Hastie, T. Kameda, "The robust beauty of majority rules in group decisions", *Psychological Review* 112(2), 494–508, 2005。[DOI](https://doi.org/10.1037/0033-295X.112.2.494)（PubMed で要旨を読んだ）
 - [B2] V. Klucharev ほか, "Reinforcement learning signal predicts social conformity", *Neuron* 61(1), 140–151, 2009。[DOI](https://doi.org/10.1016/j.neuron.2008.11.027)（PubMed で要旨を読んだ）
 - [B3] H. Hok, E. Gerdin, X. Zhao, A. Shaw, "When should the majority rule?", *Cognition* 260, 106128, 2025。[DOI](https://doi.org/10.1016/j.cognition.2025.106128)（PubMed で要旨を読んだ）
 - [B4] 伊故海貴則「明治維新と『公議』：『多数決』による政治的・社会的秩序の形成」、立命館大学の学位論文。[書誌](https://ritsumei.repo.nii.ac.jp/records/14815)。要旨の引用を検索結果で読んだ
-- [C1] 「集会」、[コトバンク](https://kotobank.jp/word/%E9%9B%86%E4%BC%9A-526283)。検索結果の要約で見た。もとになる研究は、清田義英『中世寺院法史の研究：寺院の多数決制と寺院法式』（1995、未読）

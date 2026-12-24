@@ -5,7 +5,7 @@
   "short": "ギリシアが生んだ",
   "hook": "「正義」は、見たことがない。「3」も、さわったことがない。それなのに、毎日使っている。こんな不思議な道具を、誰が、いつ作ったのだろう。",
   "share": ["「3」にも「正義」にも、", "さわったことがない。", "では誰が見つけた？"],
-  "notice": "下書き（2026-12-23）。典拠 15 件のうち 10 件は、本文の該当箇所を読んで確かめました。まだの 5 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 15 件のうち 11 件は、本文の該当箇所を読んで確かめました。まだの 4 件には印をつけています。",
   "keywords": ["抽象化", "抽象", "普遍", "ギリシア", "プラトン", "イデア", "ユダヤ教", "キリスト教", "フィロン", "ロゴス", "一神教", "枢軸時代", "ヘレニズム", "パウロ"],
   "nav": { "point": "要点", "what": "抽象とは", "history": "経緯", "invent": "柱 1 発明", "mix": "柱 2 混合", "all": "柱 3 普遍", "origin": "生まれと正しさ", "strong": "なぜ信じられるか", "human": "人間の側", "break": "抽象がこわれる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。ギリシアの人たちは、たしかに何かをした。それが何かを、言い直す必要がある。", "一つの民族の発明ではなさそうだ。では、なぜそう思っていたのだろう。"],
@@ -187,11 +187,13 @@
 
 > 「北の国のクマは、みな白い。ある町は、北の国にある。そこのクマは何色か」。行ったことがないので、わかりません。……これは、変な答えですか。
 
-1930 年代、心理学者ルリヤは、中央アジアの村でこの質問（三段論法）をした。学校に行っていない人の多くは、白とは答えなかった。「見たことがない」「行った人に聞いてくれ」。一方、学校で学んだ人は、すぐに「白」と答えた [C3]。
+1930 年代、心理学者ルリヤは、中央アジアの村でこの質問（三段論法）をした。文字を習っていない農民の多くは、白とは答えなかった。ある人は、こう言った。「私たちは、見たものの話しかしない。見ていないものの話はしない」。さらに聞かれると、「**六十か八十の人が、白いクマを見たと話すなら、信じてもよい**。私は見ていないから、言えない」。一方、教育を受けた人は、すぐに「白」と答えた [A11]。
 
-長い間、これは「抽象的に考えられない」証拠とされてきた。別の読み方もできる。**この人たちは、「知らない人の話を、確かめずに受け取らない」という、立派な決まりを守っていた**のかもしれない。前のページで見た「[知っている](../beliefs/06-knowing.html)」の基準としては、むしろ厳しい。
+できなかったのでは、ない。同じ人たちは、自分の暮らしに関わることなら、筋道どおりに結論を出せた。ルリヤ自身が、そう書いている [A11]。
 
-別の研究では、4〜5 歳の子どもに、**事実と合わない前提やおとぎ話の前提**から考える問題を出した。小さい子どもでも、筋の通った答えを出せることがあった [C4]。
+長い間、これは「抽象的に考えられない」証拠とされてきた。別の読み方もできる。**この人たちは、「知らない人の話を、確かめずに受け取らない」という、立派な決まりを守っていた**のかもしれない。ルリヤも、つまずきの一つ目を「自分の経験にない前提への**不信**」だとしている [A11]。前のページで見た「[知っている](../beliefs/06-knowing.html)」の基準としては、むしろ厳しい。
+
+別の研究では、4〜5 歳の子どもに、**事実と合わない前提やおとぎ話の前提**から考える問題を出した。小さい子どもでも、筋の通った答えを出せることがあった [C3]。
 
 そうだとすると、学校が教えるのは、抽象する**力**より、「**今は、書いてあることだけで考える**」という**遊びのルール**のほうかもしれない（これは筆者の解釈である）。
 
@@ -231,7 +233,7 @@
 - **インドと中国は、短くしか書けていない。** イスラム圏、アフリカ、アメリカ大陸の思想は、まだ入っていない。
 - **ユダヤ教の内側の議論を、ほとんど書いていない。** ラビたちの議論にも、独自の抽象がある。
 - **聖書の引用は、古い英訳から筆者が訳した。** 元の語の意味をめぐる議論には、入っていない。
-- **ルリヤの研究は、元の本を読んでいない** [C3]。村が大きな社会変動のただ中にあったことも、割り引いて見る必要がある。
+- **ルリヤの研究は、学校だけの効果を示してはいない** [A11]。くらべた「教育を受けた人」には、集団農場で新しい仕事をしていた人も含まれる。村は大きな社会変動のただ中にあり、ルリヤには「社会が変われば考え方も変わる」ことを示したい理由もあった（最後の点は、筆者の読みである）。
 - **「公理から積み上げる」のがギリシアの特徴だ、というのは筆者の見方である。** 中国の墨家との比較だけに基づいていて、インドの文法の組み立てとは、よく比べていない。最初の版では「抽象そのものを議論したのがギリシアの特徴」と書いていたが、資料に合わないので改めた。
 
 ## 典拠
@@ -248,8 +250,8 @@
 - [A8] "Logic in Classical Indian Philosophy", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/logic-india/)
 - [A9] "Mohist Canons", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/mohist-canons/)
 - [A10] "School of Names", *Stanford Encyclopedia of Philosophy*。[本文](https://plato.stanford.edu/entries/school-names/)
+- [A11] A. R. Luria, *The Making of Mind* 第 4 章。[本文](https://www.marxists.org/archive/luria/works/1979/mind/ch04.htm)。本文で確かめた
 - [B1] S. Dehaene, V. Izard, P. Pica, E. Spelke, "Core knowledge of geometry in an Amazonian indigene group", *Science* 311(5759), 381–384, 2006。[DOI](https://doi.org/10.1126/science.1121739)
 - [C1] D. A. Mullins ほか, "A Systematic Assessment of 'Axial Age' Proposals Using Global Comparative Historical Evidence", *American Sociological Review*, 2018。[書誌](https://ore.exeter.ac.uk/repository/handle/10871/36086)。検索結果の要約で見た
 - [C2] M. Hengel, *Judaism and Hellenism*（英訳 1974）。[書評](https://www.cambridge.org/core/product/91CA59C92F2AA4BB2817F0272CA560AA)。検索結果の要約で見た
-- [C3] A. R. Luria, *The Making of Mind* 第 4 章。[本文](https://www.marxists.org/archive/luria/works/1979/mind/ch04.htm)。検索結果の要約で見た
-- [C4] J. Hawkins, R. D. Pea, J. Glick, S. Scribner, "'Merds that laugh don't like mushrooms': Evidence for deductive reasoning by preschoolers", *Developmental Psychology* 20, 584–594, 1984。検索結果の要約で見た
+- [C3] J. Hawkins, R. D. Pea, J. Glick, S. Scribner, "'Merds that laugh don't like mushrooms': Evidence for deductive reasoning by preschoolers", *Developmental Psychology* 20, 584–594, 1984。検索結果の要約で見た

@@ -5,7 +5,7 @@
   "short": "お金には価値がある",
   "hook": "1 万円札は、燃やしても少し温かいだけの紙である。それでも昼ごはんが買える。その力は、紙の外にある。",
   "share": ["1 万円札は、", "なぜ", "1 万円？"],
-  "notice": "下書き（2026-12-23）。典拠 19 件のうち 12 件は、本文の該当箇所を読んで確かめました。まだの 7 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 19 件のうち 13 件は、本文の該当箇所を読んで確かめました。まだの 6 件には印をつけています。",
   "keywords": ["お金", "貨幣", "通貨", "インフレ", "ハイパーインフレ", "紙幣", "円", "ビットコイン"],
   "nav": { "point": "要点", "what": "お金とは", "history": "経緯", "accept": "柱 1 受取", "limit": "柱 2 節度", "goods": "柱 3 品物", "strong": "なぜ丈夫か", "human": "人間の側", "break": "壊れる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。お札の数字は同じでも、買えるものは減っていく。", "お札は手元に残っている。でも、受け取ってくれる人がもういない。"],
@@ -85,7 +85,7 @@
 
 日本のお札には、法律で「支払いに使われたら断れない」という力が与えられている [B2]。法律は、最初にそろえる力になる。ただし、それだけでは足りない。
 
-エルサルバドルは 2021 年、ビットコインを法定通貨にした。無料で配られた分を使った後は、アプリを入れた人の 6 割以上が一度も取引をしなかったと報告されている [C1]。**法律は受け取りを命じられるが、使いたい気持ちまでは命じられない。**
+エルサルバドルは 2021 年、ビットコインを法定通貨にした。早くにアプリを入れた人の 6 割以上が、無料で配られた分を使った後は、一度も取引をしなかった。すべての店に受け取りを義務づけたのに、実際に受け取っていたのは、**約 20%** の会社だけだった [A13]。使わない理由の一番は、「現金のほうがよい」だった [A13]。**法律は受け取りを命じられるが、使いたい気持ちまでは命じられない。**
 
 税のほうが強い支えかもしれない。スミスは、君主が「税の一部は、この紙で納めよ」と決めれば、**交換の約束がない紙にも一定の価値を与えられる**と書いた [A3]。全員が年に一度は必要とするものは、いつでも誰かが受け取るからである。
 
@@ -192,7 +192,7 @@ $$
 | 4 | 受け取りを断る店が出る | 税だけ |
 | 5 | 別のお金に置き換わる | なし |
 
-ジンバブエでは 2009 年、政府が外貨の使用を認め、自国のお金は事実上使われなくなった [C2]。社会からお金が消えたのではない。**人々は、別のお金に乗り換えた。** 壊れるのは「お金」ではなく、「あるお金」である。
+ジンバブエでは 2009 年、政府が外貨の使用を認め、自国のお金は事実上使われなくなった [C1]。社会からお金が消えたのではない。**人々は、別のお金に乗り換えた。** 壊れるのは「お金」ではなく、「あるお金」である。
 
 ### 立ち止まるための問い {#check}
 
@@ -236,10 +236,10 @@ $$
 - [A10] 関野満夫「敗戦後日本の巨額の戦時国債はどのように処理されたのか」財務総合政策研究所、2022。[PDF](https://www.mof.go.jp/pri/research/seminar/fy2022/lm20220519.pdf)
 - [A11] 財務総研スタッフ・レポート No.23-SR-01、2023。[PDF](https://www.mof.go.jp/pri/publication/research_paper_staff_report/staff25.pdf)。12 倍に届かないことは、図表 1（1945 年 9 月＝100）の目盛りから読んだ
 - [A12] S. F. Brosnan ほか, "Chimpanzee autarky", *PLOS ONE* 3(1), e1518, 2008。[DOI](https://doi.org/10.1371/journal.pone.0001518)。本文で確かめた
+- [A13] F. Alvarez, D. Argente, D. Van Patten の研究の[紹介](https://www.nber.org/digest/202207/el-salvadors-experiment-bitcoin-legal-tender)。研究所による紹介の、本文を読んだ
 - [B1] 中世日本の渡来銭についての研究。川戸貴史の[博士論文の要旨](https://www.econ.hit-u.ac.jp/jpn/download/research/research-graduate_student/phd/2007/2007kawato.pdf)など、検索結果に出た引用を読んだ
 - [B2] 日本銀行「教えて！にちぎん」。[本文](https://www.boj.or.jp/about/education/oshiete/money/c02.htm)。検索結果に出た引用を読んだ
 - [B3] T. J. Sargent, "The Ends of Four Big Inflations", 1982。[要旨](https://www.nber.org/books-and-chapters/inflation-causes-and-effects/ends-four-big-inflations)
 - [B4] B. Weber ほか, "The medial prefrontal cortex exhibits money illusion", *PNAS* 106(13), 5025–5028, 2009。[DOI](https://doi.org/10.1073/pnas.0901490106)
 - [B5] G. Camera, M. Casari, M. Bigoni, "Money and trust among strangers", *PNAS* 110(37), 14889–14893, 2013。[DOI](https://doi.org/10.1073/pnas.1301888110)
-- [C1] F. Alvarez, D. Argente, D. Van Patten の研究の[紹介](https://www.nber.org/digest/202207/el-salvadors-experiment-bitcoin-legal-tender)。検索結果の要約で見た
-- [C2] ジンバブエ・ドル、[Wikipedia（英語）](https://en.wikipedia.org/wiki/Zimbabwean_dollar_(1980%E2%80%932009))。検索結果の要約で見た
+- [C1] ジンバブエ・ドル、[Wikipedia（英語）](https://en.wikipedia.org/wiki/Zimbabwean_dollar_(1980%E2%80%932009))。検索結果の要約で見た

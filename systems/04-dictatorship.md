@@ -5,7 +5,7 @@
   "short": "強い指導者なら速い",
   "hook": "反対する人がいない国は、静かである。けれど静けさは、満足しているしるしだろうか。いちばん知りたいのは、独裁者本人かもしれない。",
   "share": ["誰も反対しない。", "それは、", "支持だろうか？"],
-  "notice": "下書き（2026-12-23）。典拠 17 件のうち 3 件は、本文の該当箇所を読んで確かめました。まだの 14 件には印をつけています。",
+  "notice": "下書き（2026-12-23）。典拠 19 件のうち 5 件は、本文の該当箇所を読んで確かめました。まだの 14 件には印をつけています。",
   "keywords": ["独裁", "独裁者", "権威主義", "暴君", "強いリーダー", "クーデター", "検閲", "後継者", "粛清"],
   "nav": { "point": "要点", "what": "独裁とは", "history": "経緯", "inner": "柱 1 側近", "silence": "柱 2 沈黙", "truth": "柱 3 真実", "strong": "なぜ丈夫か", "human": "人間の側", "break": "壊れる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。広場はまだ静かだ。静かなことしか、わからない。", "命令は出ている。でも、受け取る人がいない。"],
@@ -32,7 +32,7 @@
 
 ここでは、「**ふつうの手続きで、上の人をやめさせられない体制**」を独裁と呼ぶ（筆者の定義である）。選挙があっても、負けた政権が必ず残るなら、これに入る。
 
-独裁は一種類ではない。研究では、少なくとも次の三つに分けることが多い [C1]。
+独裁は一種類ではない。研究では、少なくとも次の三つに分けることが多い [A4]。
 
 | 型 | 力の中心 | 続きやすさ（1990 年代の研究の要約） |
 |---|---|---|
@@ -87,6 +87,10 @@
 
 数字は、スボリックのデータを引用した資料で見たものである [C2]。原本では確かめていない。
 
+割合だけでは、**なぜ**側近が離れるのかはわからない。九つの国の独裁を比べた本は、答えを「分け前の網」に見る。独裁者は、利益を配り、代わりに忠誠を受け取る。危なくなるのは、この網が切れるときである。よくある原因は二つ。**お金が尽きる**ことと、**独裁者が老いる**ことである [A5]。
+
+同じ軍でも、国によって動きは違った。フィリピンでは、軍が反対の側に付いた。インドネシアでは、後継ぎをめぐって軍が割れ、独裁者より**自分たちのその後**を選んだ。ニカラグアでは、軍は最後まで体制を守り、それでも民衆の武力に敗れた [A5]。
+
 ### 後継ぎの板ばさみ
 
 後継ぎを決めないと、側近は不安になる。この人が死んだら、忠誠に**報いてくれる人がいない**からである。決めると、その後継ぎが**今すぐ取って代わろう**とするかもしれない。
@@ -113,6 +117,14 @@
 100 人の気持ちは、ほとんど同じである。外からは、片方は革命、片方は「変わり者が一人」に見える。
 
 だから、静けさから不満の量は読めない。クランは、1989 年の東欧の革命が、**誰にも**予想できなかった理由を、この形で説明した [B4]。同じ理由で、「もうすぐ倒れる」という予想も当てにならない。
+
+### 専門家も、読みちがえた
+
+エジプトとシリアの体制は、個人、党、軍の三つの支えを持つ。政治学者ゲデスの分析では、この型が**いちばん長続きする**とされていた。ところが 2011 年 2 月、エジプトの政権は、民衆のデモであっけなく倒れた [A4]。
+
+では、残ったシリアのアサド政権は強かったのか。その年に出た論文は、この政権が「いまだ盤石」である理由を、世論調査から説明しようとした。与党の支えが、エジプトでは空洞になり、シリアでは固かった、という説明である [A4]。その政権も、長い内戦の後、2024 年 12 月、反対派の攻勢から**1 週間あまり**で崩れた [C1]。
+
+研究がだめだ、という話ではない。論文が書いた 2011 年の違いは、本当にあった。だが、「なぜ続いているか」を上手に説明できることと、「**いつまで続くか**」がわかることは、別である。
 
 ### 何を取り締まるのか
 
@@ -212,6 +224,7 @@
 - **戦争や、外国の介入を扱っていない。** 独裁が外から倒された例は多い。
 - **中国の例は、特定の時期の研究である。** 今も同じとは限らない。
 - **100 人の広場は、作った例である。** 現実の人は、人数だけで決めない。
+- **九つの国の比較は、本の書評で読んだ** [A5]。もとの本は読んでいない。
 - **独裁の下で苦しむ人の話を、ほとんどしていない。** 「続くか」だけを問うと、いちばん大事なことが落ちる。
 
 ## 典拠
@@ -221,6 +234,8 @@
 - [A1] クセノポン『ヒエロン』（H. G. Dakyns 訳）。[本文](https://www.gutenberg.org/ebooks/1175)
 - [A2] アリストテレス『政治学』第 5 巻 11〜12 章（英訳）。[本文](https://www.gutenberg.org/ebooks/6762)
 - [A3] N. マキアヴェッリ『君主論』第 17 章（英訳）。[本文](https://www.gutenberg.org/ebooks/1232)
+- [A4] 浜中新吾「ハイブリッド型権威主義体制の与党支持構造」『アジア経済』52(12)、2011。ゲデスの研究の紹介も、ここで読んだ。[本文](https://www.jstage.jst.go.jp/article/ajiakeizai/52/12/52_2/_pdf)
+- [A5] 大澤傑『独裁が揺らぐとき』（2020）の、村井友秀による書評、『防衛学研究』68、171–175、2023。[本文](https://www.jstage.jst.go.jp/article/jds/2023/68/2023_171/_pdf)
 - [B1] S. Guriev, D. Treisman, "Informational Autocrats", *Journal of Economic Perspectives* 33(4), 100–127, 2019。[要旨](https://www.aeaweb.org/doi/10.1257/jep.33.4.100)
 - [B2] M. W. Svolik, "Power Sharing and Leadership Dynamics in Authoritarian Regimes", *American Journal of Political Science* 53(2), 477–494, 2009。[要旨](https://experts.illinois.edu/en/publications/power-sharing-and-leadership-dynamics-in-authoritarian-regimes/)
 - [B3] A. Kokkonen, A. Sundell, "Delivering Stability", *American Political Science Review* 108(2), 438–453, 2014。[要旨](https://doi.org/10.1017/S000305541400015X)
@@ -232,6 +247,6 @@
 - [B9] D. Acemoglu, S. Naidu, P. Restrepo, J. A. Robinson, "Democracy Does Cause Growth"（2014 年の草稿）。[要旨](https://www.nber.org/papers/w20004)
 - [B10] M. Van Vugt, J. E. Smith, "A Dual Model of Leadership and Hierarchy: Evolutionary Synthesis", *Trends in Cognitive Sciences* 23(11), 952–967, 2019。[DOI](https://doi.org/10.1016/j.tics.2019.09.004)
 - [B11] C. von Rueden, "Making and unmaking egalitarianism in small-scale human societies", *Current Opinion in Psychology* 33, 167–171, 2020。[DOI](https://doi.org/10.1016/j.copsyc.2019.07.037)
-- [C1] B. ゲデスの、体制の型の研究（1990 年代）の紹介。のちの本 B. Geddes, J. Wright, E. Frantz, *How Dictatorships Work*, 2018 の[該当章](https://www.cambridge.org/core/books/abs/how-dictatorships-work/why-dictatorships-fall/2D04CE2B80CB358F2C843F4FB3C15092)も含め、検索結果の要約で見た
+- [C1] CNN「[シリア反体制派が「首都解放」を宣言](https://www.cnn.co.jp/world/35227064.html)」と、Forbes JAPAN の[記事](https://forbesjapan.com/articles/detail/75679)。2024 年 12 月。検索結果の要約で見た
 - [C2] スボリックのデータを引用した[博士論文](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/120843/erinmcg_1.pdf)と、M. W. Svolik, *The Politics of Authoritarian Rule*, 2012 の一節。検索結果に出た引用だけを見た
 - [C3] P. L. Lorentzen, "Regularizing Rioting", *Quarterly Journal of Political Science* 8(2), 127–158, 2013。[書誌](https://nowpublishers.com/article/Details/QJPS-12051)。検索結果の要約で見た
