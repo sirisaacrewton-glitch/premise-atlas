@@ -358,3 +358,17 @@
 ## 典拠について
 
 SEP は *Stanford Encyclopedia of Philosophy*（https://plato.stanford.edu/ ）。2026-12-23 に、該当する項目の、関係する箇所だけを読んだ。項目の全体は読んでいない。使った項目：[Capitalism](https://plato.stanford.edu/entries/capitalism/)、[Socialism](https://plato.stanford.edu/entries/socialism/)、[Meaning Holism](https://plato.stanford.edu/entries/meaning-holism/)、[Word Meaning](https://plato.stanford.edu/entries/word-meaning/)、[The Chinese Room Argument](https://plato.stanford.edu/entries/chinese-room/)、[Leibniz’s Influence on 19th Century Logic](https://plato.stanford.edu/entries/leibniz-logic-influence/)、[Hilbert’s Program](https://plato.stanford.edu/entries/hilbert-program/)、[The Frege-Hilbert Controversy](https://plato.stanford.edu/entries/frege-hilbert/)、[The Computational Theory of Mind](https://plato.stanford.edu/entries/computational-mind/)、[Law and Language](https://plato.stanford.edu/entries/law-language/)、[Human Rights](https://plato.stanford.edu/entries/rights-human/)、[Interpretation and Coherence in Legal Reasoning](https://plato.stanford.edu/entries/legal-reas-interpret/)、[Philosophy of Mathematics](https://plato.stanford.edu/entries/philosophy-mathematics/)、[Gödel’s Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/)、[Philo of Alexandria](https://plato.stanford.edu/entries/philo/)、[Religion and Science](https://plato.stanford.edu/entries/religion-science/)、[Science and Pseudo-Science](https://plato.stanford.edu/entries/pseudo-science/)、[Buddha](https://plato.stanford.edu/entries/buddha/)、[Abhidharma](https://plato.stanford.edu/entries/abhidharma/)、[Ontological Arguments](https://plato.stanford.edu/entries/ontological-arguments/)、[Cosmological Argument](https://plato.stanford.edu/entries/cosmological-argument/)。英語圏の哲学に偏っているので、ページにするときは、一次資料と、別の伝統の研究で補う。
+
+---
+
+## 次に書きたい題材（2026-12-24 追加。まだ資料に当たっていない）
+
+どれも、日常でそのまま使われる言い方を題にする。
+
+- **「自然だから、良い」**：食べ物、薬、性別、争い。「自然にそうなる」から「そうすべき」への飛躍。
+- **「国や国民は、昔からあった」**：国境、国語、伝統は、いつ作られたか。作られたことは、偽物であることを意味しない。
+- **「伝統だから、守るべき」**：続いてきたことは、何の証拠になるか。
+- **「家族だから、わかり合える」**：愛情、世話、財産という三つの働きを、一つの制度に載せていること。
+- **「学校に行けば、力がつく」**：学んだから給料が上がるのか、選ばれた印だからか。[努力のページ](beliefs/07-effort.md)の続き。
+- **「専門家が言うなら、正しい」**：[知識のページ](beliefs/06-knowing.md)の柱 3 を広げる。
+- **「自分のことは、自分が一番わかる」**：心の中を見る力の限界。

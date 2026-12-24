@@ -20,12 +20,15 @@
 - [神の存在は、証明できるのか](beliefs/04-proofs-of-god.md)（下書き）
 - [科学と宗教は、対立するのか](beliefs/05-science-and-religion.md)（下書き）
 - [「知っている」は、どこまで確かか](beliefs/06-knowing.md)（下書き）
+- [努力すれば、報われるのか](beliefs/07-effort.md)（下書き）
 - [選挙民主制は、どこから壊れるか](systems/01-electoral-democracy.md)（下書き）
 - [同調と、情報の連鎖](mechanisms/01-following-others.md)（下書き）
 - [言葉の意味は、どこにあるのか](mechanisms/02-word-meaning.md)（下書き）
 - [考えることは、計算なのか](mechanisms/03-thinking-as-calculation.md)（下書き）
 - [仏教は、なぜたくさんに分かれたのか](mechanisms/04-why-teachings-split.md)（下書き）
 - [抽象的な考えは、どこから来たのか](mechanisms/05-abstraction.md)（下書き）
+- [数字は、嘘をつかないのか](mechanisms/06-numbers.md)（下書き）
+- [罰を重くすれば、犯罪は減るのか](systems/07-punishment.md)（下書き）
 - [お金の価値は、どこから壊れるか](systems/02-value-of-money.md)（下書き）
 - [資本主義は、どこから壊れるか](systems/03-capitalism.md)（下書き）
 - [独裁は、どこから壊れるか](systems/04-dictatorship.md)（下書き）

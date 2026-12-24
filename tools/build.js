@@ -33,6 +33,24 @@ ${q.plain ? md(q.plain) : ''}${q.statement ? `<details><summary>正確な主張�
 <a class="go" href="${esc(site.mathUrl + q.url)}">証明を読む</a></figure>`;
 }
 
+// テーマ別の一覧：メニュー・トップページ・記事の末尾で使う（並びは data/site.json の themes）
+const all = pages(), byId = Object.fromEntries(all.map(p => [p.id, p]));
+const listed = site.themes.flatMap(t => t.pages);
+for (const id of listed) if (!byId[id]) throw new Error('data/site.json の themes にある原稿がない: ' + id);
+for (const p of all) if (listed.filter(x => x === p.id).length !== 1) throw new Error('data/site.json の themes に、ちょうど一回書く: ' + p.id);
+const row = (id, up, here) => `<a href="${up}${id}.html"${here ? ' aria-current="page"' : ''}><strong>${esc(byId[id].meta.title)}</strong><span>「${esc(byId[id].meta.short)}」</span></a>`;
+function menu(up, cur, secs) {
+  return `<dialog class="drawer" id="menu" aria-labelledby="menu-t"><div class="slide"><nav class="sheet" aria-labelledby="menu-t"><div class="mhead"><h2 id="menu-t">メニュー</h2><button type="button" id="menu-x" autofocus>閉じる</button></div>
+<a class="top" href="${up}index.html"${cur === 'index' ? ' aria-current="page"' : ''}>トップページ</a>
+${site.themes.map(t => `<h3>${esc(t.name)}</h3><ul>${t.pages.map(id => `<li><a href="${up}${id}.html"${id === cur ? ' aria-current="page"' : ''}>${esc(byId[id].meta.title)}</a>${id === cur && secs ? `<details class="msec"><summary>このページの中</summary><div>${secs}</div></details>` : ''}</li>`).join('')}</ul>`).join('')}</nav></div></dialog>`;
+}
+// 記事の末尾：同じテーマの記事と、次に読む記事
+function related(p) {
+  const t = site.themes.find(t => t.pages.includes(p.id)), next = listed[(listed.indexOf(p.id) + 1) % listed.length];
+  const rest = t.pages.filter(id => id !== p.id && id !== next);
+  return `<nav class="rel" aria-label="続けて読む"><h2>続けて読む</h2><p>次の記事</p><ul class="rows"><li class="next">${row(next, '../')}</li></ul>${rest.length ? `<p>「${esc(t.name)}」のほかの記事</p><ul class="rows">${rest.map(id => `<li>${row(id, '../')}</li>`).join('')}</ul>` : ''}</nav>`;
+}
+
 const index = [], cards = {};
 function renderPage(p) {
   const up = '../', [main, srcPart = ''] = p.body.split(/^## 典拠.*$/m);
@@ -86,11 +104,12 @@ function renderPage(p) {
   const n = Object.values(sources).reduce((a, s) => (a[s.c] = (a[s.c] || 0) + 1, a), {});
   const count = Object.keys(site.confidence).map(c => `<li><b class="src c${c}">${c}</b>${esc(site.confidence[c])}<strong>${n[c] || 0}件</strong></li>`).join('');
   return shell({
-    up, id: p.id, title: p.meta.title, desc: p.meta.hook, body: `
+    up, secs: nav + '<a href="#sources">典拠</a>', id: p.id, title: p.meta.title, desc: p.meta.hook, body: `
 <header class="hero"><div class="wrap split"><div><p class="kind">${site.kinds[p.kind].name}</p><h1>${heading(p.meta)}</h1><p class="hook">${esc(p.meta.hook)}</p>${p.meta.notice ? `<p class="notice">${esc(p.meta.notice)}</p>` : ''}</div>${tower(p)}</div></header>
 <nav class="toc" aria-label="目次"><div class="scroll">${nav}<a href="#sources">典拠</a></div></nav>
 <main class="prose">${html}
-<h2 id="sources">典拠</h2><ul class="conf">${count}</ul>${md(conf)}<ol class="srcs">${list}</ol></main>`,
+<h2 id="sources">典拠</h2><ul class="conf">${count}</ul>${md(conf)}<ol class="srcs">${list}</ol></main>
+${related(p)}`,
     data: { cards: local }
   });
 }
@@ -112,7 +131,7 @@ function tower(p) {
 <div class="ctl"><p class="ask">こうなると、どの柱が倒れる？</p>${opts}<p class="say" role="status">3 本とも立っている。条件を選んでみよう。</p></div></section>`;
 }
 
-function shell({ up, title, desc, body, id = 'index', data = {} }) {
+function shell({ up, title, desc, body, secs = '', id = 'index', data = {} }) {
   const img = `assets/share/${path.basename(id)}.png`, hasImg = fs.existsSync(path.join(root, img));
   const imgHash = hasImg && crypto.createHash('md5').update(fs.readFileSync(path.join(root, img))).digest('hex').slice(0, 8);
   const full = title === site.name ? `${title}　${site.tagline}` : `${title} | ${site.name}`;
@@ -126,9 +145,10 @@ function shell({ up, title, desc, body, id = 'index', data = {} }) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="${up}vendor/katex/katex.min.css"><link rel="stylesheet" href="${up}assets/style.css?v=${ver('assets/style.css')}">
 </head><body data-up="${up}">
-<div class="bar"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/icon.svg?v=${ver('assets/icon.svg')}" alt="" width="28" height="28">${esc(site.name)}</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
+<div class="bar"><div class="wrap"><button type="button" class="menu" id="menu-open" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>メニュー</button><a class="brand" href="${up}index.html"><img src="${up}assets/icon.svg?v=${ver('assets/icon.svg')}" alt="" width="28" height="28">${esc(site.name)}</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
 ${body}
 <footer><div class="wrap"><p>「${esc(site.name)}」は、ふだん意識せずに使っている判断の近道や、社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="${site.mathUrl}">Summa Mathematica</a>にあります。</p></div></footer>
+${menu(up, id, secs)}
 <div id="card" class="card" popover="auto"></div>
 <dialog id="search" aria-labelledby="search-t" closedby="any"><h1 id="search-t" class="sr">サイト内をさがす</h1>
 <form method="dialog"><input type="search" id="q" autocomplete="off" enterkeyhint="search" placeholder="例：たすうけつ、同調、3分の2" aria-label="さがす言葉" aria-controls="hits"><button aria-label="閉じる">閉じる</button></form>
@@ -139,18 +159,15 @@ ${body}
 `;
 }
 
-const all = pages();
 for (const p of all) { fs.writeFileSync(path.join(root, p.id + '.html'), renderPage(p)); console.log(p.id + '.html'); }
 const feat = all.find(p => p.id === site.featured);
-const shelf = Object.entries(site.kinds).map(([k, v]) => {
-  const mine = all.filter(p => p.kind === k).map(p => `<li><a href="${p.id}.html"><strong>${esc(p.meta.title)}</strong><span>${esc(p.meta.hook)}</span></a></li>`)
-    .concat(site.planned.filter(x => x.kind === k).map(x => `<li class="soon"><strong>${esc(x.title)}</strong><span>準備中</span></li>`)).join('');
-  return `<section class="${k}"><h2>${v.name}</h2><p>${esc(v.ask)}</p><ul>${mine}</ul></section>`;
-}).join('');
+const chips = site.themes.map(t => `<a href="#${t.id}">${esc(t.name)}<span>${t.pages.length}</span></a>`).join('');
+const shelf = site.themes.map(t => `<section id="${t.id}"><h2>${esc(t.name)}</h2><ul class="rows">${t.pages.map(id => `<li>${row(id, '')}</li>`).join('')}</ul></section>`).join('')
+  + (site.planned.length ? `<section><h2>準備中</h2><ul class="rows soon">${site.planned.map(x => `<li>${esc(x.title)}</li>`).join('')}</ul></section>` : '');
 fs.writeFileSync(path.join(root, 'index.html'), shell({
   up: '', title: site.name, desc: 'ふだん意識せずに使っている判断の近道や、当たり前に動く社会の仕組みが、何を前提にしていて、何が起こると崩れるのかを調べるノート。', body: `
 <header class="hero"><div class="wrap split"><div><h1><span>その「正しい」、</span><span>柱を抜いても</span><span>立っていられる？</span></h1><p class="hook">「みんなが賛成したから」「選挙で決まったから」。私たちは毎日、考える手間を省く近道を使っている。近道はたいてい役に立つが、前提が崩れると行き先を間違える。塔の柱を倒して試してみよう。</p><a class="btn" href="${feat.id}.html">「${esc(feat.meta.title)}」を読む</a></div>${tower(feat)}</div></header>
-<main><div class="wrap shelf">${shelf}</div>
+<main><div class="wrap"><nav class="chips" aria-label="テーマから選ぶ"><p>記事は ${all.length} 本。気になるテーマから</p><div>${chips}</div></nav><div class="shelf">${shelf}</div></div>
 <section class="how"><div class="wrap"><h2>どこまで確かめたかを、隠さない</h2><p>本文の印は典拠の確認度です。押すと、出どころと確かめ方が見られます。</p><ul class="conf">${Object.entries(site.confidence).map(([c, t]) => `<li><b class="src c${c}">${c}</b>${esc(t)}</li>`).join('')}</ul></div></section></main>` }));
 console.log('index.html');
 fs.writeFileSync(path.join(root, 'assets/search-index.js'), 'window.PA_INDEX=' + JSON.stringify({ words: JSON.parse(read('data/words.json')), rows: index }) + ';\n');

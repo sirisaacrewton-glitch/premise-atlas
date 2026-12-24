@@ -67,6 +67,33 @@
     addEventListener('scroll', () => { wait ||= requestAnimationFrame(mark); }, { passive: true }); mark();
   }
 
+  /* メニュー：開くときは滑り込ませ、画面の外へ出きってから閉じる */
+  const drawer = $('#menu'), slide = $('.slide', drawer), sheet = $('.sheet', drawer), opener = $('#menu-open');
+  const away = () => slide.scrollTo({ left: slide.scrollWidth });
+  let ready = false; // 開く途中の「まだ見えていない」を、閉じ終わりと取り違えない
+  const io = new IntersectionObserver(es => {
+    const r = es.at(-1).intersectionRatio;
+    if (r > .5) ready = true;
+    else if (r < .01 && ready && drawer.open) drawer.close();
+  }, { root: drawer, threshold: [.01, .51, 1] });
+  io.observe(sheet);
+  opener.onclick = () => {
+    ready = false; drawer.showModal(); opener.setAttribute('aria-expanded', 'true');
+    const cur = $('a[aria-current=page]', sheet);
+    const at = cur && cur.getBoundingClientRect().top - sheet.getBoundingClientRect().top + sheet.scrollTop;
+    sheet.scrollTop = at > sheet.clientHeight - 200 ? at - sheet.clientHeight / 2 : 0; // 今のページが下に隠れるときだけ送る
+    if (CSS.supports('scroll-initial-target', 'nearest')) return slide.scrollTo({ left: 0 });
+    slide.scrollTo({ left: slide.scrollWidth, behavior: 'instant' });
+    requestAnimationFrame(() => requestAnimationFrame(() => slide.scrollTo({ left: 0 })));
+  };
+  $('#menu-x').onclick = away;
+  drawer.addEventListener('click', e => {
+    if (!sheet.contains(e.target)) away();
+    else if (e.target.closest('a')) drawer.close(); // 同じページの節へも、すぐ飛べるように
+  });
+  drawer.addEventListener('cancel', e => { if (e.cancelable) { e.preventDefault(); away(); } });
+  drawer.addEventListener('close', () => opener.setAttribute('aria-expanded', 'false'));
+
   /* 検索 */
   const dlg = $('#search'), q = $('#q'), hits = $('#hits'), info = $('#info'), more = $('#more'), types = $('.types');
   const TYPE = { page: 'ページ', sec: '本文', math: '数学の定理', src: '典拠' };
@@ -122,7 +149,7 @@
       more.append(a);
     }
   }
-  const show = () => { if (!dlg.open) dlg.showModal(); q.focus(); q.select(); load(); if (state === 2) run(); };
+  const show = () => { if (drawer.open) drawer.close(); if (!dlg.open) dlg.showModal(); q.focus(); q.select(); load(); if (state === 2) run(); };
   $('#find').onclick = show;
   q.addEventListener('input', run);
   // 日本語の変換を確定する Enter では動かさない
