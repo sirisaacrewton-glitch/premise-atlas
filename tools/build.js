@@ -115,20 +115,20 @@ function tower(p) {
 function shell({ up, title, desc, body, id = 'index', data = {} }) {
   const img = `assets/share/${path.basename(id)}.png`, hasImg = fs.existsSync(path.join(root, img));
   const imgHash = hasImg && crypto.createHash('md5').update(fs.readFileSync(path.join(root, img))).digest('hex').slice(0, 8);
-  const full = title === site.name ? title : `${title} | ${site.name}`;
+  const full = title === site.name ? `${title}　${site.tagline}` : `${title} | ${site.name}`;
   return `<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${id === 'index' ? 'website' : 'article'}"><meta property="og:site_name" content="${esc(site.name)}"><meta property="og:url" content="${site.url}${id === 'index' ? '' : id + '.html'}">${hasImg ? `<meta property="og:image" content="${site.url}${img}?v=${imgHash}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">` : ''}
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17161a" media="(prefers-color-scheme:dark)">
-<link rel="icon" href="${up}assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="${up}assets/icon.svg?v=${ver('assets/icon.svg')}" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="${up}vendor/katex/katex.min.css"><link rel="stylesheet" href="${up}assets/style.css?v=${ver('assets/style.css')}">
 </head><body data-up="${up}">
-<div class="bar"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/icon.svg" alt="" width="28" height="28">${esc(site.name)}</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
+<div class="bar"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/icon.svg?v=${ver('assets/icon.svg')}" alt="" width="28" height="28">${esc(site.name)}</a><button type="button" class="find" id="find">さがす<kbd>/</kbd></button></div></div>
 ${body}
-<footer><div class="wrap"><p>${esc(site.name)}は、ふだん意識せずに使っている判断の近道や、社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="${site.mathUrl}">Summa Mathematica</a>にあります。</p></div></footer>
+<footer><div class="wrap"><p>「${esc(site.name)}」は、ふだん意識せずに使っている判断の近道や、社会の仕組みが「何を前提にしているか」を調べるノートです。</p><p>論証が崩れることと、結論が誤りであることは別です。数学の証明は<a href="${site.mathUrl}">Summa Mathematica</a>にあります。</p></div></footer>
 <div id="card" class="card" popover="auto"></div>
 <dialog id="search" aria-labelledby="search-t" closedby="any"><h1 id="search-t" class="sr">サイト内をさがす</h1>
 <form method="dialog"><input type="search" id="q" autocomplete="off" enterkeyhint="search" placeholder="例：たすうけつ、同調、3分の2" aria-label="さがす言葉" aria-controls="hits"><button aria-label="閉じる">閉じる</button></form>
