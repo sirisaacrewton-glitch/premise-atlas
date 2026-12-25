@@ -5,7 +5,7 @@
   "short": "完璧をめざすのはよい",
   "hook": "面接で短所を聞かれて、「完璧主義なところです」と答える。短所のふりをした長所である。でも、同じ言葉で苦しんでいる人がいる。二人は、同じ話をしているのだろうか。",
   "share": ["完璧主義は、", "長所？短所？", "それとも別の話？"],
-  "notice": "典拠 15 件のうち、4 件は本文の該当箇所を、11 件は論文の要旨を読んで確かめました。",
+  "notice": "典拠 15 件のうち、5 件は本文の該当箇所を、10 件は論文の要旨を読んで確かめました。",
   "keywords": ["完璧主義", "完全主義", "こだわり", "強迫性", "強迫症", "OCD", "先延ばし", "理想", "失敗", "几帳面", "真面目", "燃え尽き", "自己肯定感", "100 点", "完了"],
   "nav": { "point": "要点", "what": "四つを分ける", "history": "経緯", "result": "柱 1 成果", "mind": "柱 2 心", "split": "柱 3 分け方", "society": "誰が求めるか", "flip": "二つの標語", "strong": "残るもの", "human": "人間の側", "break": "ものさしが変わる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。高い目標が悪いのではない。「完璧をめざすのはよい」とだけは、言えなくなった。", "三本とも折れた。「よい」とも「悪い」とも言えない。何を守るための完璧なのかを、聞くしかない。"],
@@ -43,11 +43,11 @@
 
 上の二つは、誰にでもある**程度**の話である。下の二つは、生活に大きな支障が出て、専門家が判断する**診断**の名前である。右の列は、一般に言われる傾向を筆者がまとめたもので、当てはまらない人もいる。
 
-**下の二つも、同じではない。** 名前がよく似ているので、まちがえやすい。それぞれの診断を受けた人を比べた研究がある。どちらも生活の支障があり、くり返しの行動もあった。だが、**頭から離れない考え**を訴えたのは、強迫症の人だけだった。強迫性パーソナリティ症の人は、あとの大きな報酬のために目の前の小さな報酬を我慢する力が、**強すぎる**ほど強かった [B1]。
+**下の二つも、同じではない。** 名前がよく似ているので、まちがえやすい。それぞれの診断を受けた人を比べた研究がある。どちらも生活の支障があり、くり返しの行動もあった。だが、**頭から離れない考え**を訴えたのは、強迫症の人だけだった。強迫性パーソナリティ症の人は、あとの大きな報酬のために目の前の小さな報酬を我慢する力が、**強すぎる**ほど強かった [A5]。
 
 我慢する力は、ふつう長所とされる。行きすぎれば、それも苦しさになる。
 
-ただし、境目はくっきりしない。両方をもつ人もいる。二つは連続しているという見方も、違う脳の働きが関わるという見方もあり、研究は決着していない [B2]。
+ただし、境目はくっきりしない。両方をもつ人もいる。二つは連続しているという見方も、違う脳の働きが関わるという見方もあり、研究は決着していない [B1]。
 
 **「強迫性か、そうでないか」の二つに分けるだけでは足りない**、というのが、このページの出発点である。強迫症ではないが、失敗への恐れで動けない人が、大勢いるからである。
 
@@ -56,10 +56,10 @@
 > 完璧主義は、昔は「悪いもの」で、途中で「よいものもある」になり、また疑われています。
 
 1. **はじめは、一つの悪いものだった。** 完璧主義は、うつや摂食障害と結びつく、一種類の性質と考えられていた [A4]。
-2. **1978 年、「ふつうの」完璧主義と、病的な完璧主義を分けよう**という提案が出た [B3]。
+2. **1978 年、「ふつうの」完璧主義と、病的な完璧主義を分けよう**という提案が出た [B2]。
 3. **1990 年ごろ、いくつもの向きに分けて測る**ようになった。自分に求める、他人に求める、**人から求められていると感じる**、の三つに分ける方法が有名である [A1]。
-4. **2006 年のまとめ**は、「高い目標」のほうは**よい**ものだ、ただし失敗や評価を気にしすぎなければ、とした [B3]。
-5. **2017 年ごろのまとめ**は、目標のほうにも苦しさとの結びつきを見つけ、「健康な完璧主義」という考えに**疑い**を向けた [B4][B5]。
+4. **2006 年のまとめ**は、「高い目標」のほうは**よい**ものだ、ただし失敗や評価を気にしすぎなければ、とした [B2]。
+5. **2017 年ごろのまとめ**は、目標のほうにも苦しさとの結びつきを見つけ、「健康な完璧主義」という考えに**疑い**を向けた [B3][B4]。
 
 世間の標語だけでなく、**研究者の結論も揺れてきた**のである。
 
@@ -77,7 +77,7 @@
 
 ### 崩れ方 1：平均すると、はっきりしない
 
-職場の研究をまとめた 2018 年の報告は、完璧主義には、やる気などとのまとまった結びつきがあるとした。ところが、肝心の**仕事の成績**との関係は、全体として**はっきりしなかった** [B6]。
+職場の研究をまとめた 2018 年の報告は、完璧主義には、やる気などとのまとまった結びつきがあるとした。ところが、肝心の**仕事の成績**との関係は、全体として**はっきりしなかった** [B5]。
 
 理由は書かれている範囲だけではわからない。長く働くことと、出すのが遅れることが、打ち消し合っているのかもしれない（筆者の推測である）。
 
@@ -114,7 +114,7 @@
 
 ### 崩れ方 1：恐れのほうは、燃え尽きと結びつく
 
-43 の研究、約 1 万人分をまとめると、こうだった [B7]。
+43 の研究、約 1 万人分をまとめると、こうだった [B6]。
 
 - **失敗や評価への心配**：燃え尽きと、中くらいからやや大きめの結びつき。
 - **高い目標**：燃え尽きとは、ほとんど無関係か、少しだけ**逆**。
@@ -123,7 +123,7 @@
 
 ### 崩れ方 2：届いても、終わらない
 
-治療の対象になるほどの完璧主義について、こういう仕組みが提案されている [B8]。
+治療の対象になるほどの完璧主義について、こういう仕組みが提案されている [B7]。
 
 1. **自分の値打ち**を、目標に届くかどうかで決めている。
 2. 届かないと、自分を責める。
@@ -135,9 +135,9 @@
 
 ### 崩れ方 3：性質は、変えられる
 
-「性格だから仕方ない」とも言えない。完璧主義に向けた認知行動療法を試した 15 の比較試験、合わせて 912 人のまとめでは、失敗への心配も、うつや摂食障害の症状も、下がっていた [B9]。ただし、ほかの治療と直接比べた研究が足りず、これが**いちばん**よい方法かは、わかっていない。
+「性格だから仕方ない」とも言えない。完璧主義に向けた認知行動療法を試した 15 の比較試験、合わせて 912 人のまとめでは、失敗への心配も、うつや摂食障害の症状も、下がっていた [B8]。ただし、ほかの治療と直接比べた研究が足りず、これが**いちばん**よい方法かは、わかっていない。
 
-別のまとめは、こう書いている。治療で完璧主義は下がるが、「よい完璧主義を増やし、悪い完璧主義を減らす」と、**きれいに分けて効いているわけではない** [B10]。
+別のまとめは、こう書いている。治療で完璧主義は下がるが、「よい完璧主義を増やし、悪い完璧主義を減らす」と、**きれいに分けて効いているわけではない** [B9]。
 
 これが、三本目の柱につながる。
 
@@ -153,9 +153,9 @@
 
 ### 崩れ方 1：よいほうにも、結びつきが見つかる
 
-284 の研究をまとめた報告では、心の病気との結びつきは、**目標と恐れの両方**に見つかった [B4]。
+284 の研究をまとめた報告では、心の病気との結びつきは、**目標と恐れの両方**に見つかった [B3]。
 
-死にたい気持ちとの関係を調べたまとめでも、**高い目標**のほうにも、小さいながら結びつきがあった。著者たちは、「目標のほうは健康だ、勧めてよい」という考えに疑いを向けている [B5]。実際に自殺を試みることとの結びつきは、恐れのほうと、親からの批判や期待に見つかった [B5]。
+死にたい気持ちとの関係を調べたまとめでも、**高い目標**のほうにも、小さいながら結びつきがあった。著者たちは、「目標のほうは健康だ、勧めてよい」という考えに疑いを向けている [B4]。実際に自殺を試みることとの結びつきは、恐れのほうと、親からの批判や期待に見つかった [B4]。
 
 一方、燃え尽きや絶望感では、目標はむしろ**よい向き**だった。つまり、**何を調べるかで、答えが違う**。
 
@@ -163,7 +163,7 @@
 
 ### 崩れ方 2：一人の中に、両方ある
 
-二つは別の性質だが、一人の中に**いっしょにある**ことがある。燃え尽きのまとめでは、計算で恐れとの重なりを取りのぞくと、目標のよい向きが、ずっと大きくなった [B7]。つまり「目標だけなら、よい」は、**恐れを引き算したあと**で、いちばんよく見える。しかし現実の人間から、片方だけを引き算することは、難しい。
+二つは別の性質だが、一人の中に**いっしょにある**ことがある。燃え尽きのまとめでは、計算で恐れとの重なりを取りのぞくと、目標のよい向きが、ずっと大きくなった [B6]。つまり「目標だけなら、よい」は、**恐れを引き算したあと**で、いちばんよく見える。しかし現実の人間から、片方だけを引き算することは、難しい。
 
 計算の中にだけいる「恐れのない完璧主義者」を、どのくらい信じてよいか。研究者の意見も分かれている。
 
@@ -184,7 +184,7 @@
 
 > 「自分に厳しいだけです」。その厳しさは、誰の声に似ていますか。
 
-アメリカ、カナダ、イギリスの大学生、約 4 万人の答えを、1989 年から 2016 年まで比べた研究がある。完璧主義は、三つの向きのすべてで**上がっていた**。いちばん大きく上がったのは、「**人から完璧を求められている**」という感じ方だった [B11]。
+アメリカ、カナダ、イギリスの大学生、約 4 万人の答えを、1989 年から 2016 年まで比べた研究がある。完璧主義は、三つの向きのすべてで**上がっていた**。いちばん大きく上がったのは、「**人から完璧を求められている**」という感じ方だった [B10]。
 
 著者たちは、競争を強める社会の変化と並べて論じている。ただし、同じ時期に上がったことと、それが**原因**であることは、別である。
 
@@ -264,7 +264,7 @@
 ## この分析の弱点 {#weak}
 
 - **ほとんどが、質問紙の調査である。** 「自分はこうだ」と答えた内容であって、行動を見たものではない。
-- **結びつきと原因を、分けられていない。** 完璧主義が苦しさを生むのか、苦しい人が完璧にすがるのか。時間を追った研究もあるが [B5]、多くは一度きりの調査である。
+- **結びつきと原因を、分けられていない。** 完璧主義が苦しさを生むのか、苦しい人が完璧にすがるのか。時間を追った研究もあるが [B4]、多くは一度きりの調査である。
 - **海外のまとめ研究は、要旨だけを読んだ。** 結びつきの大きさを示す数字は、要旨にないものもあり、書いていない。
 - **診断の説明は、大まかである。** 正式な診断基準を写したものではない。自分や他人に当てはめる道具として、使わないでほしい。
 - **日本の調査は、大学生と若い会社員にかたよっている。** 子どもや、介護や子育てをしている人の完璧主義は、扱えていない。
@@ -277,14 +277,14 @@
 - [A2] 大谷佳子、桜井茂男「大学生における完全主義と抑うつ傾向および絶望感との関係」『心理学研究』66(1)、41–47、1995。[本文](https://www.jstage.jst.go.jp/article/jjpsy1926/66/1/66_1_41/_pdf)
 - [A3] 池田めぐみ、土屋裕介、今井良、山内祐平「上司の他者志向的完全主義が若手社員にもたらす影響」『経営行動科学』35(3)、41–59、2024。[本文](https://www.jstage.jst.go.jp/article/jaas/35/3/35_41/_pdf)
 - [A4] 齋藤路子、沢崎達夫、今野裕之「自己志向的完全主義と攻撃性および自己への攻撃性の関連の検討」『パーソナリティ研究』17(1)、60–71、2008。[本文](https://www.jstage.jst.go.jp/article/personality/17/1/17_1_60/_pdf)
-- [B1] A. Pinto ほか, "Capacity to delay reward differentiates obsessive-compulsive disorder and obsessive-compulsive personality disorder", *Biological Psychiatry* 75(8), 653–659, 2014。[DOI](https://doi.org/10.1016/j.biopsych.2013.09.007)
-- [B2] C. Marincowitz, C. Lochner, D. J. Stein, "The neurobiology of obsessive–compulsive personality disorder: A systematic review", *CNS Spectrums* 27(6), 664–675, 2022。[DOI](https://doi.org/10.1017/S1092852921000754)
-- [B3] J. Stoeber, K. Otto, "Positive conceptions of perfectionism", *Personality and Social Psychology Review* 10(4), 295–319, 2006。1978 年の提案（Hamachek）も、この要旨で確かめた。[DOI](https://doi.org/10.1207/s15327957pspr1004_2)
-- [B4] K. Limburg ほか, "The relationship between perfectionism and psychopathology: A meta-analysis", *Journal of Clinical Psychology* 73(10), 1301–1326, 2017。[DOI](https://doi.org/10.1002/jclp.22435)
-- [B5] M. M. Smith ほか, "The perniciousness of perfectionism: A meta-analytic review of the perfectionism–suicide relationship", *Journal of Personality* 86(3), 522–542, 2018。[DOI](https://doi.org/10.1111/jopy.12333)
-- [B6] D. Harari ほか, "Is perfect good? A meta-analysis of perfectionism in the workplace", *Journal of Applied Psychology* 103(10), 1121–1144, 2018。[DOI](https://doi.org/10.1037/apl0000324)
-- [B7] A. P. Hill, T. Curran, "Multidimensional perfectionism and burnout: A meta-analysis", *Personality and Social Psychology Review* 20(3), 269–288, 2016。[DOI](https://doi.org/10.1177/1088868315596286)
-- [B8] R. Shafran, Z. Cooper, C. G. Fairburn, "Clinical perfectionism: A cognitive-behavioural analysis", *Behaviour Research and Therapy* 40(7), 773–791, 2002。[DOI](https://doi.org/10.1016/s0005-7967(01)00059-6)
-- [B9] R. Galloway ほか, "The efficacy of randomised controlled trials of cognitive behaviour therapy for perfectionism", *Cognitive Behaviour Therapy* 51(2), 170–184, 2022。[DOI](https://doi.org/10.1080/16506073.2021.1952302)
-- [B10] H. Suh ほか, "A review and meta-analysis of perfectionism interventions", *Journal of Counseling Psychology* 66(4), 473–486, 2019。[DOI](https://doi.org/10.1037/cou0000355)
-- [B11] T. Curran, A. P. Hill, "Perfectionism is increasing over time: A meta-analysis of birth cohort differences from 1989 to 2016", *Psychological Bulletin* 145(4), 410–429, 2019。[DOI](https://doi.org/10.1037/bul0000138)
+- [A5] A. Pinto ほか, "Capacity to delay reward differentiates obsessive-compulsive disorder and obsessive-compulsive personality disorder", *Biological Psychiatry* 75(8), 653–659, 2014。[DOI](https://doi.org/10.1016/j.biopsych.2013.09.007)［本文は PubMed Central で読んだ］
+- [B1] C. Marincowitz, C. Lochner, D. J. Stein, "The neurobiology of obsessive–compulsive personality disorder: A systematic review", *CNS Spectrums* 27(6), 664–675, 2022。[DOI](https://doi.org/10.1017/S1092852921000754)
+- [B2] J. Stoeber, K. Otto, "Positive conceptions of perfectionism", *Personality and Social Psychology Review* 10(4), 295–319, 2006。1978 年の提案（Hamachek）も、この要旨で確かめた。[DOI](https://doi.org/10.1207/s15327957pspr1004_2)
+- [B3] K. Limburg ほか, "The relationship between perfectionism and psychopathology: A meta-analysis", *Journal of Clinical Psychology* 73(10), 1301–1326, 2017。[DOI](https://doi.org/10.1002/jclp.22435)
+- [B4] M. M. Smith ほか, "The perniciousness of perfectionism: A meta-analytic review of the perfectionism–suicide relationship", *Journal of Personality* 86(3), 522–542, 2018。[DOI](https://doi.org/10.1111/jopy.12333)
+- [B5] D. Harari ほか, "Is perfect good? A meta-analysis of perfectionism in the workplace", *Journal of Applied Psychology* 103(10), 1121–1144, 2018。[DOI](https://doi.org/10.1037/apl0000324)
+- [B6] A. P. Hill, T. Curran, "Multidimensional perfectionism and burnout: A meta-analysis", *Personality and Social Psychology Review* 20(3), 269–288, 2016。[DOI](https://doi.org/10.1177/1088868315596286)
+- [B7] R. Shafran, Z. Cooper, C. G. Fairburn, "Clinical perfectionism: A cognitive-behavioural analysis", *Behaviour Research and Therapy* 40(7), 773–791, 2002。[DOI](https://doi.org/10.1016/s0005-7967(01)00059-6)
+- [B8] R. Galloway ほか, "The efficacy of randomised controlled trials of cognitive behaviour therapy for perfectionism", *Cognitive Behaviour Therapy* 51(2), 170–184, 2022。[DOI](https://doi.org/10.1080/16506073.2021.1952302)
+- [B9] H. Suh ほか, "A review and meta-analysis of perfectionism interventions", *Journal of Counseling Psychology* 66(4), 473–486, 2019。[DOI](https://doi.org/10.1037/cou0000355)
+- [B10] T. Curran, A. P. Hill, "Perfectionism is increasing over time: A meta-analysis of birth cohort differences from 1989 to 2016", *Psychological Bulletin* 145(4), 410–429, 2019。[DOI](https://doi.org/10.1037/bul0000138)

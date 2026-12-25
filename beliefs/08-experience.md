@@ -5,7 +5,7 @@
   "short": "経験は多いほどいい",
   "hook": "若いうちに、いろいろ経験しなさい。そう言われる。けれど、百回目の海は、一回目ほど青くない。経験は、増えると何かが減ることもある。",
   "share": ["経験を積むと、", "見えるものが", "増える？減る？"],
-  "notice": "典拠 31 件のうち、14 件は本文の該当箇所を、17 件は論文の要旨を読んで確かめました。",
+  "notice": "典拠 31 件のうち、16 件は本文の該当箇所を、15 件は論文の要旨を読んで確かめました。",
   "keywords": ["経験", "慣れ", "新鮮さ", "初心", "熟練", "ベテラン", "素人", "旅行", "若いうちの苦労", "マンネリ", "勘", "直感", "経験値", "体験", "恋愛", "元恋人", "元カレ", "元カノ", "失恋", "未練", "比較", "思い出"],
   "nav": { "point": "要点", "what": "三つの意味", "history": "初心の話", "fresh": "柱 1 新鮮さ", "skill": "柱 2 上達", "view": "柱 3 視野", "past": "過去がものさしに", "life": "苦労の話", "both": "両側の証拠", "flip": "二つの標語", "strong": "残るもの", "human": "人間の側", "break": "目が閉じる順番", "links": "つながり", "weak": "この分析の弱点" },
   "say": ["「{down}」の柱が折れた。経験が無駄だとは言えない。「多ければ多いほど」とは、言えなくなった。", "三本とも折れた。残ったのは「どんな経験を、どう受け取るか」である。数は、答えではなかった。"],
@@ -138,9 +138,9 @@
 
 ここまでは、経験に不利な話が続いた。強い反対の証拠がある。
 
-アメリカで、心臓や血管、がんの大きな手術を受けた約 47 万人を調べた研究がある。八種類の手術の**すべて**で、その手術を**年に多く**行う執刀医ほど、患者の死亡が少なかった。差がいちばん大きかった膵臓の手術では、件数の少ない医師の患者が亡くなる見込み（オッズ）は、多い医師の **3.6 倍**だった [B9]。
+アメリカで、心臓や血管、がんの大きな手術を受けた約 47 万人を調べた研究がある。八種類の手術の**すべて**で、その手術を**年に多く**行う執刀医ほど、患者の死亡が少なかった。差がいちばん大きかった膵臓の手術では、件数の少ない医師の患者が亡くなる見込み（オッズ）は、多い医師の **3.6 倍**だった [B8]。
 
-子どもの手術でも、63 の研究のうち 49 で、経験が多いほど、主な結果の多くがよかった。ただし、研究の質にはばらつきがある [B10]。
+子どもの手術でも、63 の研究のうち 49 で、経験が多いほど、主な結果の多くがよかった。ただし、研究の質にはばらつきがある [B9]。
 
 腕のよい医師に患者が集まる、という逆の流れもありうるので、差のすべてが「慣れたおかげ」とは言えない（筆者の注意である）。それでも、患者の立場なら、**何件しているか**を聞く理由は十分にある。
 
@@ -160,9 +160,11 @@
 
 本人は、探しているつもりだった。
 
-肺の画像を見る専門の医師 24 人に、いつものように小さな影を探してもらった実験もある。画像の一枚に、影の 48 倍の大きさの**ゴリラ**の絵を入れておいた。**83%** が気づかなかった。その多くは、ゴリラの場所を**目では見ていた** [B7]。
+肺の画像を見る専門の医師 24 人に、いつものように小さな影を探してもらった実験もある。画像の一枚に、影の 48 倍の大きさの**ゴリラ**の絵を入れておいた。**83%** が気づかなかった。その多くは、ゴリラの場所を**目では見ていた** [A15]。
 
-経験が医師の目を悪くした、という証拠ではない（素人なら、影も見つけられない）。言えるのは、**探すのがうまい人も、探していないものは見えない**ことである。
+では、経験のない人なら気づいたのか。**逆である。** 同じ画像を見た素人は、**一人も**気づかなかった。小さな影も、医師が平均 55% を見つけたのに対し、素人は 12% だった [A15]。
+
+つまり、経験が医師の目を悪くしたのではない。見落としは、むしろ少し減っていた（ただし、人数が少なく、差はぎりぎりである）。言えるのは、**探すのがうまい人も、探していないものは見落としやすい**ことである。
 
 ### 崩れ方 2：数を増やしても、偏りは消えない
 
@@ -216,9 +218,9 @@
 
 **相手は、反論できない。** 「前の人はこうだった」と言われた人は、会ったこともない相手と、競わされる。しかも、記憶の中の人は、もう失敗しない。
 
-**比べると、相手にも伝わる。** 恋人どうし 78 組に、毎日答えてもらった研究がある。自分たちより**よさそうな関係**と比べた日は、満足や、相手への見方が下がっていた。相手のほうが比べた日にも、**自分の**満足が下がっていた。よい関係との比較が多かった人は、半年後の満足も低かった [B11]。
+**比べると、相手にも伝わる。** 恋人どうし 78 組に、毎日答えてもらった研究がある。自分たちより**よさそうな関係**と比べた日は、満足や、相手への見方が下がっていた。相手のほうが比べた日にも、**自分の**満足が下がっていた。よい関係との比較が多かった人は、半年後の満足も低かった [B10]。
 
-ただし、これは**ほかのカップル**との比較を調べたもので、昔の恋人との比較ではない。そして、人がよくするのは、「うちのほうがまし」という**逆向き**の比較のほうだった [B11]。
+ただし、これは**ほかのカップル**との比較を調べたもので、昔の恋人との比較ではない。そして、人がよくするのは、「うちのほうがまし」という**逆向き**の比較のほうだった [B10]。
 
 ### 仏教は、どこを問題にしたか
 
@@ -241,11 +243,11 @@
 仏教の見方だから正しい、とは言えない。弱い所を四つ見る。
 
 1. **仏教は、経験の敵ではない。** 言い伝えや、もっともらしい理屈や、先生だからという理由で信じるな。**自分で知って**、害になるなら捨てよ、と説く経典もある [A8]。
-2. **思い出は、役にも立つ。** 昔を懐かしむことを調べた七つの研究では、懐かしさは、さびしいときに生まれやすく、人とのつながりの感じや、自分への肯定的な気持ちを**高めた** [B12]。
-3. **別れを考えることが、育てることもある。** 別れた若者を追った研究では、意図して別れの意味を考えることは、よい変化と結びついていた。くよくよと考え込みやすい人は、その後の苦しさが大きかった [B13]。日本の大学生 114 人の調査では、別れを悔やみ、関係を戻そうとする人ほど、相手から心が離れにくく、それを通じて、人生を見通しのつくものと感じる力が低い傾向があった [A10]。
+2. **思い出は、役にも立つ。** 昔を懐かしむことを調べた七つの研究では、懐かしさは、さびしいときに生まれやすく、人とのつながりの感じや、自分への肯定的な気持ちを**高めた** [B11]。
+3. **別れを考えることが、育てることもある。** 別れた若者を追った研究では、意図して別れの意味を考えることは、よい変化と結びついていた。くよくよと考え込みやすい人は、その後の苦しさが大きかった [B12]。日本の大学生 114 人の調査では、別れを悔やみ、関係を戻そうとする人ほど、相手から心が離れにくく、それを通じて、人生を見通しのつくものと感じる力が低い傾向があった [A10]。
 4. **「手放せ」は、人を黙らせる言葉にもなる。** 傷つけた側が「過去にこだわるな」と言うのは、仏教ではなく、都合である。被害の記憶には、守る意味がある。
 
-まとめると、分かれ目は「覚えているか、忘れるか」ではない。**考えているのか、考えに運ばれているのか**である。くり返し思い悩むくせは、114 の研究のまとめでも、うつや不安などの症状と、大きく結びついていた [B14]。
+まとめると、分かれ目は「覚えているか、忘れるか」ではない。**考えているのか、考えに運ばれているのか**である。くり返し思い悩むくせは、114 の研究のまとめでも、うつや不安などの症状と、大きく結びついていた [B13]。
 
 心理学にも、仏教から来た「**無執着**」という考えがある。体験に、しがみつきも、抑えつけもしない状態をいう。無関心とは違う。楽しいことは十分に味わい、終わったら、次へ移れる [A9]。
 
@@ -267,7 +269,7 @@
 - **もとから違う人かもしれない。** 離婚の研究は、若いころの価値観、信仰、性格、親子関係などをそろえても、結びつきが消えないことを示した。それでも著者たちは、測っていない違いが残る可能性を認めている [A13]。
 - **増え方が、なめらかでない。** 離婚は、1 人から 8 人まで、ほぼ平らだった [A13]。人数のたびに比べる相手が増えるだけなら、少しずつ上がりそうなものである（筆者の疑問である）。
 - **差は、大きくない所もある。** 6〜10 人の女性でも、半分は「とても幸せ」と答えている [A12]。
-- **新しい関係が、いつも見劣りするわけではない。** 約 2,300 人を最長 20 年追った研究では、別れたあとの新しい関係は、前の関係の**はじめ**よりも、満足が高いところから始まっていた [B15]。
+- **新しい関係が、いつも見劣りするわけではない。** 約 2,300 人を最長 20 年追った研究では、別れたあとの新しい関係は、前の関係の**はじめ**よりも、満足が高いところから始まっていた [B14]。
 
 もう一つ、昔の恋人への思いを直接に測った研究がある。恋人のいる 123 人を、半年追った。**いまの関係が悪くなると**、昔の恋人への思いが強くなった。逆に、昔の恋人への思いが強まると、いまの関係が悪くなる流れもあった。ただし、それは相手が**いちばん最近の恋人**のときだけだった [A14]。
 
@@ -277,11 +279,11 @@
 
 一人としか付き合っていなくても、頭の中の理想とは比べる。ならば同じことだろうか。**同じではない**と、筆者は考える。
 
-理想は、現実に会うと**直される**。独身の 763 人を五か月追った研究では、恋人ができた人は、相手が理想に届かないとき、**理想のほうを下げていた** [B16]。「現実は、こういうものか」と学ぶのである。
+理想は、現実に会うと**直される**。独身の 763 人を五か月追った研究では、恋人ができた人は、相手が理想に届かないとき、**理想のほうを下げていた** [B15]。「現実は、こういうものか」と学ぶのである。
 
 昔の恋人は、そうはいかない。**一度は、本当にいた**からである。「そんな人はいない」と言って、下げることができない。「前の人は、してくれた」は、理想よりずっと強い証拠に見える。しかも、別れた相手からは、もう新しい情報が入らない。がっかりする機会がないので、**直されないまま残る**（この段落は、筆者の推論である）。
 
-ただし、学ぶ力も万能ではない。13 年をあけて同じ人に聞いた研究では、理想の形はかなり保たれていた [B17]。反対に、昔の恋人という実例が、「誰にでも欠点はある」と教えることもある。
+ただし、学ぶ力も万能ではない。13 年をあけて同じ人に聞いた研究では、理想の形はかなり保たれていた [A16]。反対に、昔の恋人という実例が、「誰にでも欠点はある」と教えることもある。
 
 | | 頭の中の理想 | 昔の恋人 |
 |---|---|---|
@@ -302,7 +304,7 @@
 
 > 苦労して、強くなった人がいます。苦労して、壊れた人もいます。話してくれるのは、どちらでしょう。
 
-アメリカで、つらい出来事の経験と、その後の心の健康を、何年も追った研究がある。いちばん調子がよかったのは、つらい経験が**いくらかある**人だった。多すぎる人だけでなく、**まったくない**人よりも、よかった [B8]。
+アメリカで、つらい出来事の経験と、その後の心の健康を、何年も追った研究がある。いちばん調子がよかったのは、つらい経験が**いくらかある**人だった。多すぎる人だけでなく、**まったくない**人よりも、よかった [B7]。
 
 「やはり苦労は買うべきだ」と読みたくなる。しかし、この研究から言えるのは、ここまでである。
 
@@ -317,14 +319,14 @@
 
 | 問い | 経験に有利な証拠 | 経験に不利な証拠 |
 |---|---|---|
-| 腕は上がるか | 手術は、件数の多い執刀医ほど死亡が少ない [B9] | 医師の年数が長いほど、知識や質が低い評価が多い [B2] |
+| 腕は上がるか | 手術は、件数の多い執刀医ほど死亡が少ない [B8] | 医師の年数が長いほど、知識や質が低い評価が多い [B2] |
 | 練習は効くか | ゲーム、音楽、スポーツでは、差のおよそ 2 割前後を説明 [B5] | 仕事では 1% 未満。残りの差は、ほかの理由 [B5] |
 | 勘は当たるか | 規則があり、学ぶ機会があれば、信じてよい [B4] | その条件がなければ、自信だけが残る [B4] |
-| よく見えるか | 専門家は、探しているものを見つけられる | 探していないものは、専門家にも見えない [B7] |
+| よく見えるか | 小さな影を見つける力も、思いがけないものに気づく割合も、医師のほうが素人より高い [A15] | それでも、医師の 83% はゴリラを見落とした [A15] |
 | 味わえるか | 違いを見分けられれば、同じものが同じでなくなる（推測） | 旅慣れた人は、ふつうの場所を味わいにくい [B1] |
-| 過去は助けになるか | 懐かしさは、つながりの感じを高める [B12] | くり返し思い悩むことは、症状と結びつく [B14] |
-| 恋愛はうまくなるか | 別れの意味を考えることは、よい変化と結びつく [B13] | 結婚前の相手が多い人ほど、離婚が多い [A13] |
-| 苦労は人を強くするか | いくらかある人が、いちばん調子がよい [B8] | 多すぎる人は、調子が悪い [B8] |
+| 過去は助けになるか | 懐かしさは、つながりの感じを高める [B11] | くり返し思い悩むことは、症状と結びつく [B13] |
+| 恋愛はうまくなるか | 別れの意味を考えることは、よい変化と結びつく [B12] | 結婚前の相手が多い人ほど、離婚が多い [A13] |
+| 苦労は人を強くするか | いくらかある人が、いちばん調子がよい [B7] | 多すぎる人は、調子が悪い [B7] |
 
 並べると、「どちらが勝ちか」ではないことがわかる。経験が味方になるのは、おもに三つがそろうときである。**結果が返ってくる**。**いまも続けている**。そして、**持ち方がゆるい**。最後の一つは、数を測る研究だけからは見えにくい。
 
@@ -405,7 +407,7 @@
 - **「経験」という一語に、別々の研究を集めている。** 線虫の反射、旅行の楽しみ、医師の知識を、同じ「慣れ」で説明しきれる保証はない。
 - **旅行の研究は、要旨だけを読んだ** [B1]。日本の旅行者でも同じかは、わからない。
 - **医師の研究は、2004 年までの論文のまとめである** [B2]。いまの医療には、当てはまらないかもしれない。
-- **手術の研究は、1998〜99 年のアメリカの高齢者向け保険の記録である** [B9]。件数と成績のどちらが先かは、これだけではわからない。
+- **手術の研究は、1998〜99 年のアメリカの高齢者向け保険の記録である** [B8]。件数と成績のどちらが先かは、これだけではわからない。
 - **「前の人と比べたから不満になった」ことを、直接に確かめた研究は見つけられなかった。** 人数と満足の結びつき、昔の恋人への思い、理想の変化を、別々の研究から組み合わせている。
 - **結婚の研究は、アメリカのものである。** 二つは、結婚を支える立場の団体から出ていて、専門家どうしの審査を受けた論文ではない [A11][A12]。日本で同じかは、わからない。
 - **経典は、英訳で読んだ** [A5][A6][A7][A8]。出家して悟りをめざす人への教えを、恋愛に当てはめている。もとの意味を、うすめているおそれがある。
@@ -429,20 +431,20 @@
 - [A12] N. H. Wolfinger, "Does Sexual History Affect Marital Happiness?", Institute for Family Studies, 2018。[本文](https://ifstudies.org/blog/does-sexual-history-affect-marital-happiness)
 - [A13] J. Smith, N. H. Wolfinger, "Re-Examining the Link Between Premarital Sex and Divorce", *Journal of Family Issues* 45(3), 674–696, 2024。PubMed Central の本文で読んだ。[DOI](https://doi.org/10.1177/0192513X231155673)
 - [A14] S. S. Spielmann, S. Joel, G. MacDonald, A. Kogan, "Ex Appeal: Current Relationship Quality and Emotional Attachment to Ex-Partners", *Social Psychological and Personality Science* 4(2), 175–180, 2013（オンライン版は 2012）。[DOI](https://doi.org/10.1177/1948550612448198)
+- [A15] T. Drew, M. L.-H. Võ, J. M. Wolfe, "The invisible gorilla strikes again", *Psychological Science* 24(9), 1848–1853, 2013。[DOI](https://doi.org/10.1177/0956797613479386)［本文は PubMed Central で読んだ］
+- [A16] J. C. Driebe ほか, "Stability and change of individual differences in ideal partner preferences over 13 years", *Personality and Social Psychology Bulletin* 50(8), 1263–1279, 2024。[DOI](https://doi.org/10.1177/01461672231164757)［本文は PubMed Central で読んだ］
 - [B1] J. Quoidbach ほか, "The price of abundance: How a wealth of experiences impoverishes savoring", *Personality and Social Psychology Bulletin* 41(3), 393–404, 2015。[DOI](https://doi.org/10.1177/0146167214566189)
 - [B2] N. K. Choudhry, R. H. Fletcher, S. B. Soumerai, "Systematic review: The relationship between clinical experience and quality of health care", *Annals of Internal Medicine* 142(4), 260–273, 2005。[DOI](https://doi.org/10.7326/0003-4819-142-4-200502150-00008)
 - [B3] S. B. Goldberg ほか, "Do psychotherapists improve with time and experience?", *Journal of Counseling Psychology* 63(1), 1–11, 2016。[DOI](https://doi.org/10.1037/cou0000131)
 - [B4] D. Kahneman, G. Klein, "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526, 2009。[DOI](https://doi.org/10.1037/a0016755)
 - [B5] B. N. Macnamara, D. Z. Hambrick, F. L. Oswald, "Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis", *Psychological Science* 25(8), 1608–1618, 2014（2018 年に訂正あり。訂正の内容は読んでいない）。[DOI](https://doi.org/10.1177/0956797614535810)
 - [B6] M. Bilalić, P. McLeod, F. Gobet, "Why good thoughts block better ones", *Cognition* 108(3), 652–661, 2008。[DOI](https://doi.org/10.1016/j.cognition.2008.05.005)
-- [B7] T. Drew, M. L.-H. Võ, J. M. Wolfe, "The invisible gorilla strikes again", *Psychological Science* 24(9), 1848–1853, 2013。[DOI](https://doi.org/10.1177/0956797613479386)
-- [B8] M. D. Seery, E. A. Holman, R. C. Silver, "Whatever does not kill us", *Journal of Personality and Social Psychology* 99(6), 1025–1041, 2010。[DOI](https://doi.org/10.1037/a0021344)
-- [B9] J. D. Birkmeyer ほか, "Surgeon volume and operative mortality in the United States", *New England Journal of Medicine* 349(22), 2117–2127, 2003。[DOI](https://doi.org/10.1056/NEJMsa035205)
-- [B10] J. P. McAteer ほか, "Influence of surgeon experience, hospital volume, and specialty designation on outcomes in pediatric surgery", *JAMA Pediatrics* 167(5), 468–475, 2013。[DOI](https://doi.org/10.1001/jamapediatrics.2013.25)
-- [B11] S. Thai, P. Lockwood, E. Page-Gould, "The ups and downs of being us: Cross-relationship comparisons in daily life", *Personality and Social Psychology Bulletin* 48(12), 1717–1736, 2022。[DOI](https://doi.org/10.1177/01461672211056774)
-- [B12] T. Wildschut ほか, "Nostalgia: Content, triggers, functions", *Journal of Personality and Social Psychology* 91(5), 975–993, 2006。[DOI](https://doi.org/10.1037/0022-3514.91.5.975)
-- [B13] A. del Palacio-González, D. A. Clark, L. F. O'Sullivan, "Cognitive processing in the aftermath of relationship dissolution", *Stress and Health* 33(5), 540–548, 2017。[DOI](https://doi.org/10.1002/smi.2738)
-- [B14] A. Aldao, S. Nolen-Hoeksema, S. Schweizer, "Emotion-regulation strategies across psychopathology: A meta-analytic review", *Clinical Psychology Review* 30(2), 217–237, 2010。[DOI](https://doi.org/10.1016/j.cpr.2009.11.004)
-- [B15] J. L. Bühler, U. Orth, "How relationship satisfaction changes within and across romantic relationships", *Journal of Personality and Social Psychology* 126(5), 930–945, 2024。[DOI](https://doi.org/10.1037/pspp0000492)
-- [B16] T. M. Gerlach ほか, "Predictive validity and adjustment of ideal partner preferences across the transition into romantic relationships", *Journal of Personality and Social Psychology* 116(2), 313–330, 2019。[DOI](https://doi.org/10.1037/pspp0000170)
-- [B17] J. C. Driebe ほか, "Stability and change of individual differences in ideal partner preferences over 13 years", *Personality and Social Psychology Bulletin* 50(8), 1263–1279, 2024。[DOI](https://doi.org/10.1177/01461672231164757)
+- [B7] M. D. Seery, E. A. Holman, R. C. Silver, "Whatever does not kill us", *Journal of Personality and Social Psychology* 99(6), 1025–1041, 2010。[DOI](https://doi.org/10.1037/a0021344)
+- [B8] J. D. Birkmeyer ほか, "Surgeon volume and operative mortality in the United States", *New England Journal of Medicine* 349(22), 2117–2127, 2003。[DOI](https://doi.org/10.1056/NEJMsa035205)
+- [B9] J. P. McAteer ほか, "Influence of surgeon experience, hospital volume, and specialty designation on outcomes in pediatric surgery", *JAMA Pediatrics* 167(5), 468–475, 2013。[DOI](https://doi.org/10.1001/jamapediatrics.2013.25)
+- [B10] S. Thai, P. Lockwood, E. Page-Gould, "The ups and downs of being us: Cross-relationship comparisons in daily life", *Personality and Social Psychology Bulletin* 48(12), 1717–1736, 2022。[DOI](https://doi.org/10.1177/01461672211056774)
+- [B11] T. Wildschut ほか, "Nostalgia: Content, triggers, functions", *Journal of Personality and Social Psychology* 91(5), 975–993, 2006。[DOI](https://doi.org/10.1037/0022-3514.91.5.975)
+- [B12] A. del Palacio-González, D. A. Clark, L. F. O'Sullivan, "Cognitive processing in the aftermath of relationship dissolution", *Stress and Health* 33(5), 540–548, 2017。[DOI](https://doi.org/10.1002/smi.2738)
+- [B13] A. Aldao, S. Nolen-Hoeksema, S. Schweizer, "Emotion-regulation strategies across psychopathology: A meta-analytic review", *Clinical Psychology Review* 30(2), 217–237, 2010。[DOI](https://doi.org/10.1016/j.cpr.2009.11.004)
+- [B14] J. L. Bühler, U. Orth, "How relationship satisfaction changes within and across romantic relationships", *Journal of Personality and Social Psychology* 126(5), 930–945, 2024。[DOI](https://doi.org/10.1037/pspp0000492)
+- [B15] T. M. Gerlach ほか, "Predictive validity and adjustment of ideal partner preferences across the transition into romantic relationships", *Journal of Personality and Social Psychology* 116(2), 313–330, 2019。[DOI](https://doi.org/10.1037/pspp0000170)
